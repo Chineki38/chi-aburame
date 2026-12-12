@@ -101,6 +101,10 @@ nav .wrap{display:flex;align-items:center;gap:18px;padding:0 max(5vw,16px);max-w
 .rank .r{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;color:#0f140f;background:var(--olive);padding:3px 10px;border-radius:999px}
 .step.now .rank .r{background:var(--red);color:#fff6ee}
 .step h3{margin-bottom:12px}
+.scene{margin:18px 0 20px;padding:18px 22px 20px;background:var(--paper);color:var(--paperInk);border-radius:4px;max-width:72ch;box-shadow:0 14px 30px #0006;position:relative}
+.scene span{display:inline-block;background:var(--red);color:#fff6ee;font-weight:700;font-size:13px;padding:2px 10px;border-radius:999px;margin-bottom:8px}
+.scene h4{font-family:"Shippori Mincho B1",serif;font-size:20px;margin:0 0 8px;color:#2a2716}
+.scene p{margin:0;max-width:none;font-size:16px}
 .step .gain{margin-top:6px;padding:12px 16px;border-left:3px solid var(--red);background:#ffffff08;font-size:15.5px;max-width:68ch}
 .list5{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:6px 0 14px;max-width:780px}
 .list5 li{padding:10px 14px;background:#ffffff09;border-radius:8px;font-size:15.5px}
@@ -563,7 +567,7 @@ const $ = s => document.querySelector(s);
 
 /* ---- parcours ---- */
 const steps = [
-  {k:"幼", r:"Enfance · an 57", t:"1. L'enfance – Une curiosité particulière", p:[
+  {k:"幼", r:"Enfance · an 57", sc:[{"at": 99, "t": "An 61 · Les serres closes", "p": "Chi avait quatre ans quand la guerre ravagea le Pays du Feu. Comme le reste du clan, sa famille se terra dans le quartier Aburame, à l'abri des serres, pendant que d'autres clans payaient le prix fort sur les champs de bataille. Les nuits d'alerte, l'enfant restait éveillé à regarder les insectes enfermés dans leurs bocaux. Il remarqua qu'ils s'agitaient bien avant que les adultes n'entendent quoi que ce soit au-dehors : des shinobis passaient près du quartier, et les colonies le savaient déjà. Ce fut sa toute première observation, griffonnée maladroitement sur la première page de son carnet. Elle lui apprit très tôt qu'observer pouvait suffire à survivre."}], t:"1. L'enfance – Une curiosité particulière", p:[
     "Chi naquit au sein du quartier Aburame, dans une famille attachée aux traditions et aux connaissances de son clan.",
     "Dès son plus jeune âge, il fut initié aux particularités de son héritage. Comme les autres enfants Aburame, il apprit progressivement à vivre avec les insectes qui partageraient son corps, à comprendre leurs besoins et à respecter l'équilibre nécessaire à leur coexistence.",
     "Cependant, Chi développa rapidement une curiosité qui dépassait le simple apprentissage des techniques traditionnelles.",
@@ -571,7 +575,7 @@ const steps = [
     "Il commença notamment à tenir un carnet dans lequel il consignait ses observations. Il y notait les différences entre certaines espèces, leurs habitudes alimentaires, leur sensibilité au chakra et les conditions dans lesquelles elles semblaient les plus efficaces.",
     "Cette habitude lui valut parfois les remarques de ses proches, qui lui rappelaient qu'il devait également apprendre à devenir un véritable shinobi."],
     g:"Chi comprit alors qu'il ne pourrait pas se contenter d'observer le monde depuis les serres du clan. S'il souhaitait approfondir ses connaissances, il devrait également apprendre à affronter les dangers du monde extérieur."},
-  {k:"下忍", r:"Académie an 63 · Genin an 69", t:"2. L'Académie et le passage au rang de Genin", p:[
+  {k:"下忍", r:"Académie an 63 · Genin an 69", sc:[{"at": 4, "t": "An 65 · Le fils du clan qui se cache", "p": "Chi avait commencé l'Académie pendant les derniers mois de la guerre. En l'an 65, Hiruzen Sarutobi était tombé et Kaen Akabane, un héros de guerre sans clan, venait d'être choisi par les daimyos pour devenir Hokage. Dans la cour, certains enfants n'avaient pas oublié que les Aburame avaient traversé la guerre avec si peu de pertes, quand leurs propres familles portaient encore le deuil. On l'appelait « le fils du clan qui se cache ». Chi ne répondit jamais : il se contenta d'observer, et prit l'habitude de garder ses pensées pour lui. C'est sans doute de là que lui vient cette réserve que beaucoup prennent pour de la froideur."}, {"at": 99, "t": "An 70 · La nuit du quartier Uchiha", "p": "Chi était Genin depuis à peine un an lorsque vint la nuit de l'an 70. Ce soir-là, bien avant les cris venus du quartier Uchiha, ses insectes s'agitèrent comme jamais : des chakras nombreux et rapides traversaient le village. Le lendemain, il nota tout dans son carnet et voulut en parler. Les anciens du clan le lui interdirent : « Ce n'est pas notre affaire. » Il obéit, mais il n'a jamais déchiré ces pages. Il ignore encore ce qu'il a réellement perçu cette nuit-là, et c'est peut-être la question qui le hante le plus."}], t:"2. L'Académie et le passage au rang de Genin", p:[
     "Son entrée à l'Académie marqua une nouvelle étape dans son apprentissage.",
     "Chi se révéla être un élève particulièrement attentif aux enseignements théoriques. Il appréciait notamment les cours portant sur les mécanismes du chakra, les stratégies de combat et les différentes propriétés des techniques ninja.",
     "En revanche, les exercices physiques et les affrontements directs lui demandaient davantage d'efforts.",
@@ -582,7 +586,7 @@ const steps = [
     "Ces expériences lui permirent de découvrir une réalité différente de celle enseignée à l'Académie. Sur le terrain, les situations étaient rarement aussi prévisibles que dans les exercices.",
     "Il commença alors à expérimenter différentes utilisations de ses insectes, notamment pour la reconnaissance, la surveillance et la collecte d'informations."],
     g:"Il comprit rapidement que leur utilité ne se limitait pas à infliger des dégâts."},
-  {k:"中忍", r:"Chūnin · an 73", t:"3. Le rang de Chūnin – Apprendre à analyser", p:[
+  {k:"中忍", r:"Chūnin · an 73", sc:[{"at": 99, "t": "An 75 · Le désert", "p": "Deux ans après sa promotion, Chi fut envoyé en reconnaissance près de la frontière du Pays du Vent, là où la guerre silencieuse entre Konoha et Suna n'a jamais vraiment cessé. Dans la chaleur du désert, ses insectes faiblirent en quelques heures : la sécheresse les épuisait et le sable brouillait leurs perceptions. Privée de ses yeux, l'équipe fut repérée par une patrouille de Suna et ne s'en sortit que de justesse. De retour à Konoha, Chi passa des semaines dans les serres à reproduire la chaleur et la sécheresse du désert. C'est de cet échec que naquirent ses études sur la température, l'humidité et les conditions environnementales."}], t:"3. Le rang de Chūnin – Apprendre à analyser", p:[
     "Après plusieurs années de missions et d'entraînement, Chi fut finalement promu Chūnin.",
     "Cette promotion représenta un tournant dans sa carrière.",
     "Il ne s'agissait plus simplement d'exécuter les instructions de ses supérieurs, mais également de prendre des initiatives et d'assumer davantage de responsabilités.",
@@ -594,7 +598,7 @@ const steps = [
     "Toutefois, Chi découvrit également les limites de ses connaissances.",
     "Certaines expériences ne donnaient aucun résultat concluant, tandis que d'autres entraînaient des conséquences imprévues sur ses insectes."],
     g:"Il apprit ainsi qu'une expérience ratée n'était pas nécessairement inutile, à condition d'en comprendre les raisons."},
-  {k:"特上", r:"Tokubetsu Jōnin · an 81", t:"4. Tokubetsu Jōnin – La recherche au service du village", p:[
+  {k:"特上", r:"Tokubetsu Jōnin · an 81", sc:[{"at": 99, "t": "An 83 · Ce qui se partage", "p": "Au retour d'une mission, un shinobi de son équipe fut empoisonné par la piqûre d'un insecte que les ninjas médecins ne connaissaient pas. Chi, lui, le reconnut : il figurait dans ses notes. Il partagea ce qu'il savait avec le médecin, et le blessé survécut. Quelques jours plus tard, un ancien du clan le convoqua et lui reprocha durement d'avoir livré un savoir Aburame à un étranger. Chi en tira la règle qu'il suit depuis : partager ce qui peut sauver une vie ou servir le village, jamais les secrets qui font la force du clan."}], t:"4. Tokubetsu Jōnin – La recherche au service du village", p:[
     "Avec l'expérience acquise au fil de ses missions, Chi développa une spécialisation suffisamment importante pour être reconnu comme Tokubetsu Jōnin.",
     "Cette reconnaissance lui permit de consacrer davantage de temps à ses domaines de prédilection, tout en conservant une activité opérationnelle.",
     "Il commença notamment à s'intéresser à la manière dont les connaissances scientifiques du clan pouvaient profiter aux autres shinobis.",
@@ -603,7 +607,7 @@ const steps = [
     ["Développer des méthodes de reconnaissance plus efficaces grâce aux insectes.","Étudier les capacités de détection de certaines espèces.","Améliorer la résistance des colonies face à différents environnements.","Trouver de nouvelles applications défensives et utilitaires.","Étudier les interactions entre le chakra et les organismes vivants."],
     "Il commença également à échanger avec d'autres spécialistes lorsque leurs connaissances pouvaient compléter les siennes."],
     g:"Cette période lui fit comprendre que la recherche ne devait pas nécessairement rester une activité solitaire. Les découvertes les plus intéressantes pouvaient naître de la confrontation entre plusieurs points de vue."},
-  {k:"上忍", r:"Jōnin · depuis l'an 86", now:true, t:"5. Jōnin – Un nouveau rôle au sein de Konoha", p:[
+  {k:"上忍", r:"Jōnin · depuis l'an 86", sc:[{"at": 99, "t": "An 87 · L'embuscade qui n'eut pas lieu", "p": "Peu après sa nomination au rang de Jōnin, Chi accompagna une équipe chargée d'escorter un convoi de ravitaillement vers un poste frontalier. La veille du départ, il envoya ses insectes en avant sur la route prévue. Ils revinrent avec des traces de chakra là où personne ne devait se trouver. L'équipe changea d'itinéraire : le convoi arriva intact, et personne ne mourut. Il ne sut jamais avec certitude qui les attendait, mais ce jour-là, il comprit que son véritable rôle n'était pas de gagner des combats, mais d'en éviter certains. C'est de là que vient son objectif de limiter les pertes humaines durant les missions."}], now:true, t:"5. Jōnin – Un nouveau rôle au sein de Konoha", p:[
     "Aujourd'hui reconnu comme Jōnin, Chi possède une expérience suffisante pour assumer des missions importantes et participer à la formation de la nouvelle génération.",
     "Il considère néanmoins que son évolution ne doit pas s'arrêter à l'obtention de ce grade.",
     "Son statut lui donne désormais davantage de responsabilités, aussi bien envers le village qu'envers son clan.",
@@ -611,10 +615,11 @@ const steps = [
     "Il envisage également de développer un espace de recherche au sein du quartier Aburame, où les membres du clan pourraient partager leurs observations, leurs expériences et leurs découvertes."],
     g:"Pour Chi, un clan ne doit pas uniquement préserver son héritage. Il doit également être capable de le faire évoluer."}
 ];
+const scn = (s,i) => (s.sc||[]).filter(c=>c.at===i).map(c=>`<div class="scene"><span>Scène</span><h4>${c.t}</h4><p>${c.p}</p></div>`).join("");
 $("#timeline").innerHTML = steps.map(s => `
   <div class="step${s.now?" now":""}">
     <div class="rank"><div class="k">${s.k}</div><span class="r">${s.r}</span></div>
-    <div><h3>${s.t}</h3>${s.p.map(x=>Array.isArray(x)?`<ul class="list5">${x.map(y=>`<li>${y}</li>`).join("")}</ul>`:`<p>${x}</p>`).join("")}
+    <div><h3>${s.t}</h3>${s.p.map((x,i)=>(Array.isArray(x)?`<ul class="list5">${x.map(y=>`<li>${y}</li>`).join("")}</ul>`:`<p>${x}</p>`)+scn(s,i)).join("")}${scn(s,99)}
     <div class="gain">${s.g}</div></div>
   </div>`).join("");
 
