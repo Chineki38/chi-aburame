@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Candidature Chi Aburame</title>
+<meta name="claude:search" content="Page de candidature de jeu de rôle pour un shinobi du clan Aburame, Jōnin de Konoha, chercheur en insectes et éclaireur. On y lit son histoire, son caractère, sa spécialité de reconnaissance, ses objectifs à court, moyen et long terme. Fond sombre de forêt, planche d'entomologie illustrée et petits insectes animés qui traversent l'écran. Façon dossier de personnage ou fiche ninja inspirée de Naruto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0f140f;--bg2:#151c14;--card:#1a2219;--line:#2c3829;--ink:#ece6d3;--mute:#aeb39d;--olive:#7d8c56;--moss:#3f4d2c;--red:#e2462f;--paper:#e9e1c8;--paperInk:#1d1a12}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Zen Kaku Gothic New","Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.mincho{font-family:"Shippori Mincho B1","Yu Mincho",Georgia,serif;font-weight:800;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4.4vw,48px);max-width:20ch}
+h3{font-size:clamp(20px,2.2vw,25px);font-weight:700}
+p{margin:0 0 14px;max-width:68ch}
+a{color:inherit}
+ul{margin:0;padding:0;list-style:none}
+.band{position:relative;overflow-x:clip;padding-block:clamp(44px,6vw,92px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto;position:relative}
+.alt{background:var(--bg2)}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--ink)}
+.mute{color:var(--mute)}
+.kicker{display:flex;align-items:center;gap:12px;color:var(--olive);font-weight:700;margin-bottom:14px;font-size:15px}
+.kicker b{font-family:"Shippori Mincho B1",serif;font-size:26px;color:var(--red);font-weight:800}
+.ghost{position:absolute;right:0;top:10px;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:clamp(120px,20vw,280px);line-height:1;color:#ffffff07;pointer-events:none;user-select:none;writing-mode:vertical-rl}
+
+/* nav */
+nav{position:relative;z-index:30;overflow-x:clip;background:#0b0f0bee;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;padding:0 max(5vw,16px);max-width:none}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:19px;flex:none;padding:12px 0}
+.seal{display:inline-grid;place-items:center;width:34px;height:34px;background:var(--red);color:#fff4ea;border-radius:6px;font-size:19px;transform:rotate(-4deg)}
+.scroll{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+.scroll a{flex:none;text-decoration:none;color:var(--mute);padding:14px 10px;font-size:15px;border-bottom:2px solid transparent}
+.scroll a:hover,.scroll a:focus-visible{color:var(--ink);border-bottom-color:var(--red);outline:none}
+#swarmBtn{flex:none;background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:0 14px;height:40px;font:500 14px "Zen Kaku Gothic New",sans-serif;cursor:pointer}
+#swarmBtn:hover,#swarmBtn:focus-visible{border-color:var(--olive);outline:none}
+@media(min-width:900px){nav{position:sticky;top:0}}
+
+/* hero */
+.hero{background:radial-gradient(120% 90% at 78% 40%,#1f2a1a 0%,#121811 55%,#0c100b 100%);overflow:hidden;padding-top:clamp(36px,5vw,70px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(46px,7.4vw,96px);letter-spacing:-.01em}
+.hero h1 small{display:block;font-size:.34em;color:var(--olive);font-weight:700;margin-bottom:10px;letter-spacing:.02em}
+.jp{font-family:"Shippori Mincho B1",serif;color:var(--red);font-size:clamp(20px,2.4vw,28px);margin:10px 0 18px;font-weight:700}
+.idcard{margin-top:26px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#0d120ccc;max-width:560px}
+.idcard div{padding:12px 16px;border-top:1px solid var(--line)}
+.idcard div:nth-child(-n+2){border-top:0}
+.idcard div:nth-child(odd){border-right:1px solid var(--line)}
+.idcard span{display:block;font-size:13px;color:var(--mute)}
+.idcard strong{font-size:17px;font-weight:700}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:700;text-decoration:none;border:1px solid var(--line);cursor:pointer;font:700 15px "Zen Kaku Gothic New",sans-serif;color:var(--ink);background:none}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff7f0}
+.btn:hover{filter:brightness(1.1)}
+.btn:focus-visible{outline:2px solid var(--paper);outline-offset:2px}
+.plate{position:relative}
+.plate svg{width:100%;height:auto;display:block;max-width:600px;margin-left:auto}
+.plate .cap{font-size:14px;color:var(--mute);text-align:right;margin-top:4px}
+.ant-l{transform-origin:244px 132px;animation:tw 4.2s ease-in-out infinite}
+.ant-r{transform-origin:276px 132px;animation:tw 3.6s ease-in-out infinite reverse}
+@keyframes tw{0%,100%{transform:rotate(0)}40%{transform:rotate(-5deg)}70%{transform:rotate(3deg)}}
+.leg{animation:lg 2.8s ease-in-out infinite}
+@keyframes lg{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+
+/* quote strip */
+.strip{background:var(--red);color:#fff6ee}
+.strip .wrap{display:flex;gap:clamp(16px,3vw,40px);align-items:center;flex-wrap:wrap}
+.strip blockquote{margin:0;font-family:"Shippori Mincho B1",serif;font-size:clamp(22px,3vw,34px);font-weight:700;line-height:1.25;flex:1 1 420px;max-width:none}
+.strip .who{flex:0 1 260px;font-size:15px;opacity:.92}
+
+/* two cols */
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);margin-top:30px}
+.note{background:var(--paper);color:var(--paperInk);border-radius:4px;padding:22px 24px;position:relative;box-shadow:0 18px 40px #0007;transform:rotate(-.6deg)}
+.note h3{color:#3c3a1f;margin-bottom:10px}
+.note p{max-width:none;margin-bottom:12px}
+.note .pin{position:absolute;top:-12px;left:28px;width:24px;height:24px;border-radius:50%;background:var(--red);box-shadow:inset -3px -3px 0 #0003}
+.note ul li{padding:6px 0 6px 22px;position:relative;border-top:1px dashed #0002}
+.note ul li:first-child{border-top:0}
+.note ul li::before{content:"";position:absolute;left:4px;top:15px;width:8px;height:6px;border-radius:50%;background:#2b2a1a}
+
+/* lore */
+.lore{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:30px}
+.lore>div{padding:clamp(20px,3vw,34px)}
+.lore>div+div{background:#1c2418;border-left:1px solid var(--line)}
+.lore h3{margin-bottom:16px}
+.lore li{padding:10px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:70px minmax(0,1fr);gap:12px}
+.lore li:first-child{border-top:0}
+.lore li b{font-family:"Shippori Mincho B1",serif;color:var(--olive);font-size:17px}
+.src{font-size:13px;color:var(--mute);margin-top:14px}
+
+/* timeline */
+.tl{margin-top:34px;display:grid;gap:0}
+.step{display:grid;grid-template-columns:170px minmax(0,1fr);gap:clamp(16px,3vw,40px);padding:26px 0;border-top:1px solid var(--line)}
+.rank{position:relative}
+.rank .k{font-family:"Shippori Mincho B1",serif;font-size:clamp(30px,3.4vw,44px);font-weight:800;color:var(--ink);line-height:1}
+.rank .r{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;color:#0f140f;background:var(--olive);padding:3px 10px;border-radius:999px}
+.step.now .rank .r{background:var(--red);color:#fff6ee}
+.step h3{margin-bottom:12px}
+.step .gain{margin-top:6px;padding:12px 16px;border-left:3px solid var(--red);background:#ffffff08;font-size:15.5px;max-width:68ch}
+.list5{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:6px 0 14px;max-width:780px}
+.list5 li{padding:10px 14px;background:#ffffff09;border-radius:8px;font-size:15.5px}
+
+/* traits */
+.traits{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,32px);margin-top:30px}
+.tbox h3{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.tbox h3 span{font-size:15px;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:700;color:var(--mute)}
+.trait{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.trait b{font-family:"Shippori Mincho B1",serif;font-size:19px}
+.pos b{color:#b9c98a}
+.neg b{color:#ef8a74}
+
+/* scout */
+.scout{background:linear-gradient(180deg,#0c110c,#121a10)}
+.pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:32px}
+.pil{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;position:relative;overflow:hidden}
+.pil svg{width:58px;height:58px;display:block;margin-bottom:14px}
+.pil h3{font-size:20px;margin-bottom:8px}
+.pil p{font-size:15.5px;margin:0}
+.front{margin-top:18px;padding:clamp(18px,3vw,28px);border:1px solid #6b5a33;border-radius:14px;background:linear-gradient(120deg,#2a2414,#16190f)}
+.front h3{color:#e8cf8f;margin-bottom:10px}
+.front p{margin:0;max-width:none}
+.limits{margin-top:18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start;background:#2a160f;border:1px solid #5a2a1c;border-radius:14px;padding:20px 22px}
+.limits .seal{width:46px;height:46px;font-size:24px}
+.limits p{margin:0;max-width:none}
+.obj .after{margin-top:16px;padding:14px 18px;border-left:3px solid var(--olive);background:#ffffff08}
+.obj .after p{margin:0 0 8px}.obj .after p:last-child{margin:0}
+.phase .sum{font-size:15.5px;color:var(--ink);padding:12px 14px;background:#ffffff09;border-radius:8px;margin:0 0 12px}
+
+/* objectives */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.tab{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--mute);font:700 15px "Zen Kaku Gothic New",sans-serif;cursor:pointer}
+.tab[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tab:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.obj{display:none;margin-top:22px}
+.obj.on{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(18px,3vw,44px)}
+.obj .intro p{color:var(--mute)}
+.obj ol{margin:0;padding:0;list-style:none;counter-reset:o;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px}
+.obj ol li{position:relative;padding:12px 14px 12px 44px;background:var(--card);border:1px solid var(--line);border-radius:10px;font-size:15.5px}
+.obj ol li::before{content:"";position:absolute;left:14px;top:18px;width:16px;height:11px;border-radius:50% 50% 45% 45%;background:#070907;box-shadow:0 0 0 1.5px var(--olive)}
+.obj ol li.new{border-color:#5d3a2a}
+.obj ol li.new::before{box-shadow:0 0 0 1.5px var(--red)}
+.legendnote{font-size:14px;color:var(--mute);margin-top:14px}
+.legendnote i{display:inline-block;width:14px;height:10px;border-radius:50%;background:#070907;box-shadow:0 0 0 1.5px var(--red);margin-right:6px;vertical-align:middle}
+
+/* roadmap */
+.obj.full.on{grid-template-columns:minmax(0,1fr);gap:20px}
+.obj.full .intro p{max-width:80ch}
+.road{margin-top:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.phase{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;position:relative}
+.phase .bar{height:8px;border-radius:99px;background:#ffffff10;margin:14px 0 18px;overflow:hidden}
+.phase .bar i{display:block;height:100%;background:var(--olive);border-radius:99px}
+.phase:last-child .bar i{background:var(--red)}
+.phase .t{font-size:14px;color:var(--mute);font-weight:700}
+.phase li{padding:8px 0;border-top:1px solid var(--line);font-size:15.5px}
+.phase li:first-child{border-top:0}
+
+/* philosophy */
+.philo{background:var(--paper);color:var(--paperInk)}
+.philo .kicker{color:#5b6a3a}
+.philo .ghost{color:#0000000a}
+.philo blockquote{margin:28px 0 0;font-family:"Shippori Mincho B1",serif;font-weight:700;font-size:clamp(24px,3.4vw,40px);line-height:1.2;max-width:28ch}
+.philo blockquote+blockquote{margin-top:30px;padding-top:30px;border-top:1px solid #0002;color:#7c2414}
+.philo .grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:end}
+.philo p{color:#3a3628}
+
+/* projects */
+.proj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:32px}
+.pcard{border-radius:14px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.pcard svg{display:block;width:100%;height:auto;background:#0b100b}
+.pcard div{padding:18px 20px 22px}
+.pcard h3{margin-bottom:8px;font-size:21px}
+.pcard p{font-size:15.5px;margin:0}
+.politic{margin-top:14px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(16px,3vw,40px);background:#1d1410;border:1px solid #4a2a1e;border-radius:14px;padding:clamp(20px,3vw,32px)}
+.politic h3{color:#f3b19f}
+.politic p{margin:0;max-width:none}
+
+/* why */
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);margin-top:28px}
+.check li{padding:12px 0 12px 34px;border-top:1px solid var(--line);position:relative}
+.check li:first-child{border-top:0}
+.check li::before{content:"";position:absolute;left:4px;top:19px;width:14px;height:8px;border-left:3px solid var(--red);border-bottom:3px solid var(--red);transform:rotate(-45deg)}
+
+footer{background:#090c08;padding:36px max(5vw,16px);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+footer .brand{color:var(--ink)}
+
+#swarm{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:20}
+
+@media(max-width:900px){
+  .hero .wrap,.cols,.lore,.traits,.obj.on,.philo .grid,.politic,.why{grid-template-columns:minmax(0,1fr)}
+  .lore>div+div{border-left:0;border-top:1px solid var(--line)}
+  .pillars{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .road,.proj{grid-template-columns:minmax(0,1fr)}
+  .plate svg{margin:0 auto}
+  .plate .cap{text-align:center}
+}
+@media(max-width:600px){
+  .step{grid-template-columns:minmax(0,1fr);gap:10px}
+  .trait{grid-template-columns:minmax(0,1fr);gap:2px}
+  .pillars{grid-template-columns:minmax(0,1fr)}
+  .idcard{grid-template-columns:minmax(0,1fr)}
+  .idcard div{border-right:0!important;border-top:1px solid var(--line)!important}
+  .idcard div:first-child{border-top:0!important}
+  .ghost{display:none}
+  .brand .nm{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .ant-l,.ant-r,.leg{animation:none}
+}
+</style>
+</head>
+<body>
+
+<nav aria-label="Sections">
+  <div class="wrap">
+    <a class="brand" href="#top" style="text-decoration:none"><span class="seal">油</span><span class="nm">Chi Aburame</span></a>
+    <div class="scroll">
+      <a href="#profil">Profil</a>
+      <a href="#lore">Le clan</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#caractere">Caractère</a>
+      <a href="#eclaireur">Éclaireur</a>
+      <a href="#objectifs">Objectifs</a>
+      <a href="#philosophie">Philosophie</a>
+      <a href="#projets">Projets RP</a>
+      <a href="#pourquoi">Pourquoi lui</a>
+    </div>
+    <button id="swarmBtn" type="button" aria-pressed="true">Colonie : en vol</button>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1><small>Candidature · Konohagakure</small>Chi Aburame</h1>
+      <div class="jp">油女 チ · 上忍</div>
+      <p class="lead">Shinobi du clan Aburame, Jōnin de Konohagakure. Chercheur autant que soldat, il étudie les insectes qui vivent dans son corps et met ce savoir au service du terrain : reconnaissance, surveillance, investigation.</p>
+      <div class="idcard">
+        <div><span>Grade</span><strong>Jōnin</strong></div>
+        <div><span>Village</span><strong>Konohagakure</strong></div>
+        <div><span>Clan</span><strong>Aburame</strong></div>
+        <div><span>Âge</span><strong>31 ans (né en l'an 57)</strong></div>
+        <div><span>Rôle sur le terrain</span><strong>Éclaireur scientifique</strong></div>
+        <div><span>Spécialité</span><strong>Entomologie, recherche et stratégie</strong></div>
+      </div>
+      <div class="cta">
+        <a class="btn red" href="#parcours">Lire son parcours</a>
+        <button class="btn" type="button" id="releaseBtn">Libérer la colonie</button>
+      </div>
+    </div>
+
+    <figure class="plate" style="margin:0">
+      <svg viewBox="0 0 560 600" role="img" aria-label="Planche d'entomologie : un insecte kikaichū vu de dessus, avec ses parties annotées">
+        <defs>
+          <linearGradient id="ely" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#3a4630"/><stop offset=".55" stop-color="#151b12"/><stop offset="1" stop-color="#050705"/>
+          </linearGradient>
+          <linearGradient id="pro" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#46543a"/><stop offset="1" stop-color="#0a0d09"/>
+          </linearGradient>
+          <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+            <stop offset="0" stop-color="#7d8c56" stop-opacity=".28"/><stop offset="1" stop-color="#7d8c56" stop-opacity="0"/>
+          </radialGradient>
+          <clipPath id="bodyClip"><path d="M280 236C352 236 376 300 374 372C372 456 328 508 280 516C232 508 188 456 186 372C184 300 208 236 280 236Z"/></clipPath>
+          <pattern id="hex" width="28" height="48.5" patternUnits="userSpaceOnUse" patternTransform="scale(1.1)">
+            <path d="M14 0L28 8V24L14 32L0 24V8Z M14 32V48.5" fill="none" stroke="#7d8c56" stroke-opacity=".09" stroke-width="1"/>
+          </pattern>
+        </defs>
+        <rect width="560" height="600" fill="url(#hex)"/>
+        <circle cx="280" cy="330" r="250" fill="url(#glow)"/>
+        <!-- loupe -->
+        <circle cx="280" cy="330" r="226" fill="none" stroke="#aeb39d" stroke-opacity=".25" stroke-width="1.5" stroke-dasharray="2 9"/>
+        <circle cx="280" cy="330" r="242" fill="none" stroke="#aeb39d" stroke-opacity=".12" stroke-width="1"/>
+        <text x="280" y="30" text-anchor="middle" font-family="Shippori Mincho B1,serif" font-size="22" font-weight="700" fill="#ece6d3">Planche I · Kikaichū 寄壊蟲</text>
+        <!-- ombre portée -->
+        <ellipse cx="296" cy="392" rx="112" ry="150" fill="#000" opacity=".45"/>
+        <!-- pattes -->
+        <g class="leg" stroke="#0a0d09" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+          <path d="M214 270L150 236L116 182"/><path d="M346 270L410 236L444 182"/>
+          <path d="M196 340L120 346L80 392"/><path d="M364 340L440 346L480 392"/>
+          <path d="M206 420L146 472L140 540"/><path d="M354 420L414 472L420 540"/>
+        </g>
+        <g stroke="#7d8c56" stroke-opacity=".55" stroke-width="1.6" stroke-linecap="round" fill="none">
+          <path d="M150 232L116 178"/><path d="M410 232L444 178"/>
+          <path d="M120 342L80 388"/><path d="M440 342L480 388"/>
+          <path d="M146 468L140 536"/><path d="M414 468L420 536"/>
+        </g>
+        <!-- antennes -->
+        <g class="ant-l" fill="none" stroke="#0a0d09" stroke-width="5" stroke-linecap="round"><path d="M262 140C238 96 206 74 170 66"/><circle cx="170" cy="66" r="6" fill="#0a0d09"/></g>
+        <g class="ant-r" fill="none" stroke="#0a0d09" stroke-width="5" stroke-linecap="round"><path d="M298 140C322 96 354 74 390 66"/><circle cx="390" cy="66" r="6" fill="#0a0d09"/></g>
+        <!-- corps -->
+        <path d="M280 236C352 236 376 300 374 372C372 456 328 508 280 516C232 508 188 456 186 372C184 300 208 236 280 236Z" fill="url(#ely)"/>
+        <g clip-path="url(#bodyClip)">
+          <path d="M280 230L280 520L400 520L400 230Z" fill="#000" opacity=".28"/>
+          <g fill="#aeb39d" opacity=".12">
+            <circle cx="236" cy="300" r="2"/><circle cx="226" cy="330" r="2"/><circle cx="222" cy="362" r="2"/><circle cx="226" cy="394" r="2"/><circle cx="236" cy="426" r="2"/><circle cx="250" cy="458" r="2"/>
+            <circle cx="324" cy="300" r="2"/><circle cx="334" cy="330" r="2"/><circle cx="338" cy="362" r="2"/><circle cx="334" cy="394" r="2"/><circle cx="324" cy="426" r="2"/><circle cx="310" cy="458" r="2"/>
+          </g>
+          <ellipse cx="236" cy="320" rx="20" ry="58" fill="#e9e1c8" opacity=".10" transform="rotate(14 236 320)"/>
+        </g>
+        <path d="M280 240V512" stroke="#000" stroke-width="3"/>
+        <path d="M282 244V508" stroke="#7d8c56" stroke-opacity=".35" stroke-width="1"/>
+        <path d="M200 300C206 270 232 248 262 242" fill="none" stroke="#c9d2a6" stroke-opacity=".35" stroke-width="2" stroke-linecap="round"/>
+        <!-- pronotum -->
+        <ellipse cx="280" cy="214" rx="66" ry="42" fill="url(#pro)"/>
+        <path d="M226 200C238 184 258 176 280 176" fill="none" stroke="#c9d2a6" stroke-opacity=".35" stroke-width="2" stroke-linecap="round"/>
+        <!-- tête -->
+        <ellipse cx="280" cy="158" rx="38" ry="28" fill="#1b2216"/>
+        <ellipse cx="256" cy="152" rx="9" ry="7" fill="#05070a"/><ellipse cx="304" cy="152" rx="9" ry="7" fill="#05070a"/>
+        <circle cx="253" cy="149" r="2.4" fill="#cfe6c0" opacity=".8"/><circle cx="301" cy="149" r="2.4" fill="#cfe6c0" opacity=".8"/>
+        <path d="M266 132C262 120 270 112 276 116M294 132C298 120 290 112 284 116" fill="none" stroke="#0a0d09" stroke-width="4" stroke-linecap="round"/>
+        <!-- chakra -->
+        <g fill="#9ee6c8">
+          <circle cx="280" cy="300" r="2.5" opacity=".7"/><circle cx="268" cy="352" r="2" opacity=".5"/><circle cx="292" cy="404" r="2.5" opacity=".6"/><circle cx="276" cy="452" r="2" opacity=".45"/>
+        </g>
+        <!-- annotations -->
+        <g font-family="Zen Kaku Gothic New,sans-serif" font-size="20" fill="#ece6d3">
+          <g stroke="#e2462f" stroke-width="1.5" fill="none"><path d="M170 66L96 104H40"/><path d="M228 150L120 150"/><path d="M350 330L430 300H540"/><path d="M262 470L150 556H40"/></g>
+          <g fill="#e2462f"><circle cx="170" cy="66" r="4"/><circle cx="228" cy="150" r="4"/><circle cx="350" cy="330" r="4"/><circle cx="262" cy="470" r="4"/></g>
+          <text x="40" y="96">Antennes</text>
+          <text x="40" y="124" font-size="16" fill="#aeb39d">perçoivent le chakra</text>
+          <text x="16" y="142">Mandibules</text>
+          <text x="16" y="170" font-size="16" fill="#aeb39d">se nourrissent de chakra</text>
+          <text x="540" y="292" text-anchor="end">Élytres</text>
+          <text x="540" y="324" font-size="16" fill="#aeb39d" text-anchor="end">vol discret, éclaireur</text>
+          <text x="40" y="548">Colonie</text>
+          <text x="40" y="578" font-size="16" fill="#aeb39d">vit dans le corps de l'hôte</text>
+        </g>
+      </svg>
+      <figcaption class="cap">Croquis tiré du carnet de Chi</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section class="strip band" style="padding-block:clamp(28px,4vw,48px)">
+  <div class="wrap">
+    <blockquote>« Une bataille se gagne parfois bien avant que le premier kunai ne soit lancé. Il suffit de savoir observer ce que les autres ne voient pas. »</blockquote>
+    <div class="who">Sa philosophie d'éclaireur.</div>
+  </div>
+</section>
+
+<section class="band" id="profil">
+  <div class="ghost">観察</div>
+  <div class="wrap">
+    <div class="kicker"><b>壱</b>I. Présentation du personnage</div>
+    <h2>Pour lui, un insecte n'est pas une arme : c'est un sujet d'étude</h2>
+    <div class="cols">
+      <div>
+        <p class="lead">Chi Aburame est un shinobi issu du clan Aburame, reconnu pour sa capacité à héberger des colonies d'insectes au sein de son propre corps. Contrairement à certains de ses semblables qui se concentrent principalement sur l'exploitation militaire de cette particularité, Chi a très tôt développé un intérêt particulier pour l'étude de ces organismes.</p>
+        <p>Pour lui, les insectes ne sont pas simplement des armes ou des outils permettant de vaincre un adversaire. Ils représentent un véritable sujet d'étude, dont les capacités, les comportements et les possibilités d'évolution restent encore largement méconnus.</p>
+        <p>Il considère que le potentiel du clan ne réside pas uniquement dans les techniques transmises par les générations précédentes, mais également dans sa capacité à repousser les limites de ses propres connaissances.</p>
+        <p>Cette vision l'a progressivement conduit à consacrer une partie importante de sa vie à la recherche, sans pour autant délaisser ses responsabilités de shinobi.</p>
+      </div>
+      <div class="note">
+        <span class="pin"></span>
+        <h3>Observer avant de frapper</h3>
+        <p>Chi considère que les insectes du clan Aburame représentent un potentiel bien supérieur à leur simple utilisation offensive. Grâce à leur discrétion et à leurs différentes particularités, ils peuvent devenir de précieux outils pour observer, surveiller et recueillir des informations.</p>
+        <p>Il souhaite notamment développer cette facette de son clan en étudiant comment utiliser ses colonies pour effectuer des missions de reconnaissance, infiltrer certaines zones, surveiller des individus ou encore anticiper les mouvements ennemis.</p>
+        <p style="margin:0">Pour lui, un affrontement ne commence pas au moment où les premiers coups sont échangés, mais bien avant, lorsque les informations permettent de comprendre le terrain et les intentions adverses.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="lore">
+  <div class="ghost">油女</div>
+  <div class="wrap">
+    <div class="kicker"><b>弐</b>Le clan dans le lore</div>
+    <h2>Un clan puissant et secret, qu'il veut faire avancer par le savoir</h2>
+    <div class="lore">
+      <div>
+        <h3>Ce que dit le lore</h3>
+        <ul>
+          <li><b>An 16</b><span>Les Aburame rejoignent Konoha, juste après les Nara et les Hyūga, et s'installent dans un quartier à l'écart.</span></li>
+          <li><b>Guerre</b><span>Grâce à leur capacité à se dissimuler, ils traversent la Troisième Grande Guerre avec bien moins de pertes que les autres et deviennent le clan le plus nombreux.</span></li>
+          <li><b>Secret</b><span>Ils gardent leurs travaux secrets, même pour les autorités du village, et passent de longues heures dans leurs serres et leurs laboratoires.</span></li>
+          <li><b>Suna</b><span>Depuis la fin de la guerre, Konoha et Suna se livrent une guerre silencieuse aux frontières.</span></li>
+          <li><b>An 88</b><span>Leur nombre leur donne un poids que les autres clans de Konoha observent avec méfiance.</span></li>
+        </ul>
+        <p class="src">D'après la page lore de Void RP.</p>
+      </div>
+      <div>
+        <h3>Ce qu'en fait Chi</h3>
+        <ul>
+          <li><b>Savoir</b><span>Chi cherche à faire évoluer son clan par le savoir plutôt que par la puissance. C'est ce qui peut le rendre intéressant sur le long terme, surtout avec le contexte du lore où les Aburame ont survécu à la guerre, renforcé leur influence et gardé leurs travaux secrets.</span></li>
+          <li><b>Politique</b><span>Il y a également un vrai potentiel politique : Chi pourrait progressivement défendre l'idée que les connaissances du clan doivent être mieux reconnues à Konoha, tout en restant prudent sur les secrets qu'il accepte de partager.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="parcours">
+  <div class="ghost">道</div>
+  <div class="wrap">
+    <div class="kicker"><b>参</b>II. Background</div>
+    <h2>De l'enfant au carnet jusqu'au Jōnin qui forme les suivants</h2>
+    <div class="tl" id="timeline"></div>
+  </div>
+</section>
+
+<section class="band alt" id="caractere">
+  <div class="ghost">性</div>
+  <div class="wrap">
+    <div class="kicker"><b>肆</b>III. Caractère</div>
+    <h2>Calme, observateur et méthodique, avec les défauts qui vont avec</h2>
+    <div class="cols" style="margin-top:22px">
+      <div>
+        <p class="lead">Chi est un homme calme, observateur et particulièrement méthodique.</p>
+        <p>Il possède une manière de réfléchir assez structurée. Avant de prendre une décision, il préfère recueillir des informations, étudier les différentes possibilités et anticiper les conséquences de ses actes.</p>
+        <p style="margin:0">Sa curiosité représente probablement son trait de caractère le plus important. Il s'intéresse à de nombreux domaines, mais porte une attention particulière aux sciences naturelles, au fonctionnement du chakra et aux particularités des insectes.</p>
+      </div>
+      <div>
+        <p>Il peut parfois sembler distant, notamment lorsqu'il est plongé dans ses réflexions. Pourtant, cette attitude ne traduit pas nécessairement un manque d'intérêt envers les autres.</p>
+        <p style="margin:0">Il apprécie les échanges intellectuels et se montre particulièrement attentif aux personnes capables de lui apporter un nouveau regard sur un sujet.</p>
+      </div>
+    </div>
+    <div class="traits">
+      <div class="tbox pos"><h3>Ses principales qualités <span>長所</span></h3><div id="good"></div></div>
+      <div class="tbox neg"><h3>Ses principaux défauts <span>短所</span></h3><div id="bad"></div></div>
+    </div>
+    <p class="lead" style="margin-top:26px">Il n'est cependant pas dépourvu d'humour ou de spontanéité. Il possède simplement une manière assez particulière d'aborder les relations humaines.</p>
+  </div>
+</section>
+
+<section class="band scout" id="eclaireur">
+  <div class="ghost">偵察</div>
+  <div class="wrap">
+    <div class="kicker"><b>伍</b>Une spécialisation : l'éclaireur scientifique</div>
+    <h2>L'éclaireur scientifique : ses recherches servent sur le terrain</h2>
+    <div class="cols" style="margin-top:22px">
+      <p class="lead" style="margin:0">C'est l'une de ses principales spécialités : utiliser ses connaissances scientifiques sur les insectes pour développer des capacités de surveillance, d'observation, d'investigation et d'éclaireur.</p>
+      <p class="lead" style="margin:0">L'idée est que Chi ne soit pas uniquement un chercheur dans son laboratoire, mais aussi un shinobi capable d'exploiter ses recherches directement sur le terrain.</p>
+    </div>
+    <div class="pillars" id="pillars"></div>
+    <div class="front">
+      <h3>Là où son rôle prend tout son sens : la frontière du Pays du Vent</h3>
+      <p>Officiellement, la guerre avec Suna est terminée depuis l'an 64. Officieusement, elle n'a jamais cessé : les deux villages reforment leurs armées dans l'ombre, et les plaines frontalières, les déserts et les zones riches en ressources sont devenus le théâtre d'une guerre silencieuse. C'est là que les missions de reconnaissance de Chi ont le plus de sens : observer les mouvements adverses sans être vu, comprendre le terrain et prévenir Konoha avant que la situation ne bascule.</p>
+    </div>
+    <div class="limits">
+      <span class="seal">限</span>
+      <p><strong>Des limites assumées.</strong> Chi n'est pas un espion omniscient capable de tout voir et de tout savoir. Ses insectes lui permettent de recueillir des informations, mais leurs observations ont des limites et peuvent nécessiter une interprétation. Cela donne beaucoup plus de possibilités de RP aux autres joueurs et évite que sa spécialisation devienne trop puissante.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="objectifs">
+  <div class="ghost">志</div>
+  <div class="wrap">
+    <div class="kicker"><b>陸</b>IV. Objectifs du personnage</div>
+    <h2>Quatre cercles d'objectifs : lui, son clan, Konoha et les joueurs</h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div id="panels"></div>
+    <p class="legendnote"><i></i>Bordure rouge : objectifs liés à la spécialité d'éclaireur.</p>
+  </div>
+</section>
+
+<section class="band philo" id="philosophie">
+  <div class="ghost">継承</div>
+  <div class="wrap">
+    <div class="kicker"><b>漆</b>V. Vision du clan et philosophie</div>
+    <div class="grid">
+      <div>
+        <h2>Ne pas remettre en cause la tradition, mais bâtir dessus</h2>
+        <p style="margin:22px 0 0">Sa philosophie repose sur une idée simple :</p>
+        <blockquote style="margin-top:10px">« Nos ancêtres nous ont transmis des connaissances. Notre responsabilité n'est pas simplement de les conserver, mais de comprendre ce qu'ils n'ont pas encore découvert. »</blockquote>
+      </div>
+      <div>
+        <p>Chi considère que le clan Aburame possède une particularité que peu de familles shinobis peuvent réellement exploiter de la même manière : une relation biologique et permanente avec des organismes vivants.</p>
+        <p>Cette particularité représente à ses yeux une opportunité scientifique exceptionnelle.</p>
+        <p>Là où certains voient uniquement des insectes capables de dévorer le chakra d'un adversaire, Chi voit des organismes possédant des caractéristiques encore insuffisamment étudiées.</p>
+        <p style="margin:0">Il ne souhaite pas remettre en question les méthodes traditionnelles du clan. Au contraire, il considère qu'elles constituent une base solide sur laquelle les prochaines générations peuvent construire.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="projets">
+  <div class="ghost">研究</div>
+  <div class="wrap">
+    <div class="kicker"><b>捌</b>Projets à développer en jeu</div>
+    <h2>Trois projets pour faire vivre le RP au-delà du combat</h2>
+    <div class="proj">
+      <article class="pcard">
+        <svg viewBox="0 0 400 190" aria-hidden="true">
+          <rect width="400" height="190" fill="#0f160e"/>
+          <path d="M40 190V92Q200 10 360 92V190" fill="#1d2a18" stroke="#7d8c56" stroke-opacity=".5"/>
+          <path d="M80 190V100M120 190V70M160 190V56M200 190V52M240 190V56M280 190V70M320 190V100" stroke="#7d8c56" stroke-opacity=".3"/>
+          <path d="M70 190C90 150 110 150 120 120C130 150 150 160 160 190Z" fill="#3f5a2c"/><path d="M220 190C236 140 262 136 270 110C282 140 296 150 300 190Z" fill="#4b6a32"/>
+          <rect x="150" y="150" width="100" height="40" fill="#2b2418"/><rect x="146" y="146" width="108" height="6" fill="#4a3f2a"/>
+          <rect x="170" y="128" width="14" height="22" rx="2" fill="#9ee6c8" opacity=".35"/><rect x="200" y="122" width="16" height="28" rx="2" fill="#9ee6c8" opacity=".25"/>
+          <g fill="#050705"><ellipse cx="300" cy="60" rx="5" ry="3.5"/><ellipse cx="318" cy="48" rx="4" ry="3"/><ellipse cx="96" cy="70" rx="4" ry="3"/></g>
+        </svg>
+        <div><h3>1. Le laboratoire Aburame</h3><p>Un espace dédié à l'étude des insectes, avec des serres, des espaces d'observation et des carnets de recherche. Les autres membres du clan pourraient y apporter leurs propres découvertes.</p></div>
+      </article>
+      <article class="pcard">
+        <svg viewBox="0 0 400 190" aria-hidden="true">
+          <rect width="400" height="190" fill="#0f160e"/>
+          <path d="M60 30H196V170H60Z" fill="#e9e1c8"/><path d="M204 30H340V170H204Z" fill="#ded5b9"/>
+          <path d="M196 30Q200 26 204 30V170Q200 174 196 170Z" fill="#a99f82"/>
+          <g fill="#1d1a12"><ellipse cx="128" cy="92" rx="22" ry="30"/><ellipse cx="128" cy="58" rx="13" ry="9"/></g>
+          <g stroke="#1d1a12" stroke-width="3" stroke-linecap="round"><path d="M108 80L86 70M148 80L170 70M106 100L84 104M150 100L172 104M110 116L92 132M146 116L164 132"/></g>
+          <g stroke="#1d1a12" stroke-opacity=".4" stroke-width="3" stroke-linecap="round"><path d="M222 54H320M222 70H300M222 86H316M222 112H290M222 128H318M222 144H270"/></g>
+          <circle cx="306" cy="150" r="13" fill="#e2462f"/>
+        </svg>
+        <div><h3>2. Le registre des espèces</h3><p>Un ouvrage regroupant les espèces étudiées, leurs caractéristiques, leurs comportements, leurs avantages et leurs limites. Un projet collectif qui pourrait évoluer avec les joueurs.</p></div>
+      </article>
+      <article class="pcard">
+        <svg viewBox="0 0 400 190" aria-hidden="true">
+          <rect width="400" height="190" fill="#0f160e"/>
+          <g fill="none" stroke-width="3">
+            <circle cx="140" cy="96" r="54" stroke="#7d8c56"/><circle cx="260" cy="96" r="54" stroke="#e2462f"/><circle cx="200" cy="40" r="30" stroke="#aeb39d" stroke-opacity=".6"/>
+          </g>
+          <text x="140" y="104" text-anchor="middle" font-family="Shippori Mincho B1,serif" font-size="28" fill="#ece6d3">蟲</text>
+          <text x="260" y="104" text-anchor="middle" font-family="Shippori Mincho B1,serif" font-size="28" fill="#ece6d3">医</text>
+          <text x="200" y="49" text-anchor="middle" font-family="Shippori Mincho B1,serif" font-size="22" fill="#ece6d3">感</text>
+          <g fill="#050705"><ellipse cx="200" cy="100" rx="6" ry="4"/><ellipse cx="190" cy="118" rx="5" ry="3.5"/><ellipse cx="212" cy="84" rx="5" ry="3.5"/></g>
+        </svg>
+        <div><h3>3. Les collaborations interclaniques</h3><p>Des projets avec les médecins, les spécialistes du chakra et les autres clans pour étudier de nouvelles applications des insectes. Cela permettrait de créer du RP en dehors du quartier Aburame.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="pourquoi">
+  <div class="ghost">理由</div>
+  <div class="wrap">
+    <div class="kicker"><b>玖</b>VI. Pourquoi choisir ce personnage ?</div>
+    <h2>Un personnage qui crée du jeu pour les autres, pas seulement pour lui</h2>
+    <div class="why">
+      <div>
+        <p class="lead">Chi Aburame offre la possibilité de développer un RP qui ne repose pas exclusivement sur les combats et les missions.</p>
+        <p>Son approche scientifique permet de créer des interactions avec de nombreux profils de personnages : médecins, chercheurs, membres d'autres clans, jeunes shinobis ou encore responsables du village.</p>
+        <p>Je souhaite notamment exploiter une facette des Aburame qui peut être particulièrement intéressante en RP : leur dimension scientifique.</p>
+      </div>
+      <div>
+        <p>Le but serait de construire progressivement des projets, de réaliser des expériences, de développer des relations et de faire évoluer le clan à travers les découvertes de ses membres.</p>
+        <p>Je ne souhaite pas que Chi soit un personnage possédant déjà toutes les réponses. Au contraire, je veux qu'il puisse rencontrer des difficultés, échouer dans certaines expériences, remettre ses hypothèses en question et apprendre des autres joueurs.</p>
+        <p class="lead" style="margin:0">L'obtention du rang de Jōnin ne représente donc pas une finalité, mais plutôt le point de départ d'une nouvelle étape dans son évolution.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="brand"><span class="seal">油</span>Chi Aburame · Candidature RP</span>
+    <span>Konohagakure · Clan Aburame · Jōnin</span>
+  </div>
+</footer>
+
+<canvas id="swarm" aria-hidden="true"></canvas>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+
+/* ---- parcours ---- */
+const steps = [
+  {k:"幼", r:"Enfance · an 57", t:"1. L'enfance – Une curiosité particulière", p:[
+    "Chi naquit au sein du quartier Aburame, dans une famille attachée aux traditions et aux connaissances de son clan.",
+    "Dès son plus jeune âge, il fut initié aux particularités de son héritage. Comme les autres enfants Aburame, il apprit progressivement à vivre avec les insectes qui partageraient son corps, à comprendre leurs besoins et à respecter l'équilibre nécessaire à leur coexistence.",
+    "Cependant, Chi développa rapidement une curiosité qui dépassait le simple apprentissage des techniques traditionnelles.",
+    "Alors que d'autres enfants s'intéressaient davantage aux capacités offensives de leurs colonies, lui préférait observer leur comportement. Il pouvait passer de longues heures à examiner leurs déplacements, leur organisation et leurs réactions face à différents environnements.",
+    "Il commença notamment à tenir un carnet dans lequel il consignait ses observations. Il y notait les différences entre certaines espèces, leurs habitudes alimentaires, leur sensibilité au chakra et les conditions dans lesquelles elles semblaient les plus efficaces.",
+    "Cette habitude lui valut parfois les remarques de ses proches, qui lui rappelaient qu'il devait également apprendre à devenir un véritable shinobi."],
+    g:"Chi comprit alors qu'il ne pourrait pas se contenter d'observer le monde depuis les serres du clan. S'il souhaitait approfondir ses connaissances, il devrait également apprendre à affronter les dangers du monde extérieur."},
+  {k:"下忍", r:"Académie an 63 · Genin an 69", t:"2. L'Académie et le passage au rang de Genin", p:[
+    "Son entrée à l'Académie marqua une nouvelle étape dans son apprentissage.",
+    "Chi se révéla être un élève particulièrement attentif aux enseignements théoriques. Il appréciait notamment les cours portant sur les mécanismes du chakra, les stratégies de combat et les différentes propriétés des techniques ninja.",
+    "En revanche, les exercices physiques et les affrontements directs lui demandaient davantage d'efforts.",
+    "Il n'était pas naturellement le meilleur combattant de sa promotion. Il avait tendance à réfléchir longuement avant d'agir, parfois au point de manquer certaines occasions.",
+    "Il apprit progressivement à corriger ce défaut en comprenant que la connaissance ne suffisait pas toujours. Un shinobi devait être capable de prendre une décision rapidement, même lorsque toutes les informations n'étaient pas disponibles.",
+    "Après avoir obtenu son diplôme, Chi fut affecté à une équipe de Genin.",
+    "Ses premières missions furent principalement constituées de tâches simples : accompagnement, surveillance, récupération et protection de civils.",
+    "Ces expériences lui permirent de découvrir une réalité différente de celle enseignée à l'Académie. Sur le terrain, les situations étaient rarement aussi prévisibles que dans les exercices.",
+    "Il commença alors à expérimenter différentes utilisations de ses insectes, notamment pour la reconnaissance, la surveillance et la collecte d'informations."],
+    g:"Il comprit rapidement que leur utilité ne se limitait pas à infliger des dégâts."},
+  {k:"中忍", r:"Chūnin · an 73", t:"3. Le rang de Chūnin – Apprendre à analyser", p:[
+    "Après plusieurs années de missions et d'entraînement, Chi fut finalement promu Chūnin.",
+    "Cette promotion représenta un tournant dans sa carrière.",
+    "Il ne s'agissait plus simplement d'exécuter les instructions de ses supérieurs, mais également de prendre des initiatives et d'assumer davantage de responsabilités.",
+    "Il fut notamment amené à participer à des missions nécessitant une préparation plus approfondie.",
+    "C'est durant cette période qu'il commença à développer une approche plus scientifique de ses techniques.",
+    "Il entreprit de comparer les performances de différentes colonies d'insectes dans des situations variées. Il cherchait notamment à comprendre comment leur comportement pouvait être influencé par la température, l'humidité, les conditions environnementales ou encore les dépenses de chakra.",
+    "Il conserva soigneusement ses résultats afin de pouvoir les comparer au fil du temps.",
+    "Ses recherches lui permirent d'améliorer progressivement la gestion de ses colonies, mais également de mieux anticiper leurs réactions dans des situations inhabituelles.",
+    "Toutefois, Chi découvrit également les limites de ses connaissances.",
+    "Certaines expériences ne donnaient aucun résultat concluant, tandis que d'autres entraînaient des conséquences imprévues sur ses insectes."],
+    g:"Il apprit ainsi qu'une expérience ratée n'était pas nécessairement inutile, à condition d'en comprendre les raisons."},
+  {k:"特上", r:"Tokubetsu Jōnin · an 81", t:"4. Tokubetsu Jōnin – La recherche au service du village", p:[
+    "Avec l'expérience acquise au fil de ses missions, Chi développa une spécialisation suffisamment importante pour être reconnu comme Tokubetsu Jōnin.",
+    "Cette reconnaissance lui permit de consacrer davantage de temps à ses domaines de prédilection, tout en conservant une activité opérationnelle.",
+    "Il commença notamment à s'intéresser à la manière dont les connaissances scientifiques du clan pouvaient profiter aux autres shinobis.",
+    "Jusqu'alors, ses recherches concernaient principalement les insectes et leur utilisation personnelle. Il souhaitait désormais étudier des applications plus larges.",
+    "Il réfléchit notamment à différentes possibilités :",
+    ["Développer des méthodes de reconnaissance plus efficaces grâce aux insectes.","Étudier les capacités de détection de certaines espèces.","Améliorer la résistance des colonies face à différents environnements.","Trouver de nouvelles applications défensives et utilitaires.","Étudier les interactions entre le chakra et les organismes vivants."],
+    "Il commença également à échanger avec d'autres spécialistes lorsque leurs connaissances pouvaient compléter les siennes."],
+    g:"Cette période lui fit comprendre que la recherche ne devait pas nécessairement rester une activité solitaire. Les découvertes les plus intéressantes pouvaient naître de la confrontation entre plusieurs points de vue."},
+  {k:"上忍", r:"Jōnin · depuis l'an 86", now:true, t:"5. Jōnin – Un nouveau rôle au sein de Konoha", p:[
+    "Aujourd'hui reconnu comme Jōnin, Chi possède une expérience suffisante pour assumer des missions importantes et participer à la formation de la nouvelle génération.",
+    "Il considère néanmoins que son évolution ne doit pas s'arrêter à l'obtention de ce grade.",
+    "Son statut lui donne désormais davantage de responsabilités, aussi bien envers le village qu'envers son clan.",
+    "Il souhaite notamment contribuer au développement des connaissances des Aburame, en encourageant les jeunes générations à ne pas simplement reproduire les techniques existantes, mais à chercher à les comprendre et à les améliorer.",
+    "Il envisage également de développer un espace de recherche au sein du quartier Aburame, où les membres du clan pourraient partager leurs observations, leurs expériences et leurs découvertes."],
+    g:"Pour Chi, un clan ne doit pas uniquement préserver son héritage. Il doit également être capable de le faire évoluer."}
+];
+$("#timeline").innerHTML = steps.map(s => `
+  <div class="step${s.now?" now":""}">
+    <div class="rank"><div class="k">${s.k}</div><span class="r">${s.r}</span></div>
+    <div><h3>${s.t}</h3>${s.p.map(x=>Array.isArray(x)?`<ul class="list5">${x.map(y=>`<li>${y}</li>`).join("")}</ul>`:`<p>${x}</p>`).join("")}
+    <div class="gain">${s.g}</div></div>
+  </div>`).join("");
+
+/* ---- caractère ---- */
+const good = [["Méthodique","il organise ses recherches et ses missions avec rigueur."],["Curieux","il cherche constamment à approfondir ses connaissances."],["Patient","il sait qu'une découverte demande parfois beaucoup de temps."],["Observateur","il accorde de l'importance aux détails souvent négligés."],["Responsable","il assume les conséquences de ses décisions."]];
+const bad = [["Perfectionniste","il peut consacrer trop de temps à une expérience."],["Têtu","il lui est parfois difficile d'abandonner une hypothèse."],["Réservé","il éprouve quelques difficultés à exprimer spontanément ses émotions."],["Analytique","il peut avoir tendance à trop réfléchir avant d'agir."],["Exigeant","il attend des autres le même sérieux qu'il s'impose à lui-même."]];
+const tr = a => a.map(([n,d])=>`<div class="trait"><b>${n}</b><span>${d.charAt(0).toUpperCase()+d.slice(1)}</span></div>`).join("");
+$("#good").innerHTML = tr(good); $("#bad").innerHTML = tr(bad);
+
+/* ---- éclaireur ---- */
+const ico = {
+  eye:'<svg viewBox="0 0 60 60"><path d="M6 30Q30 8 54 30Q30 52 6 30Z" fill="none" stroke="#ece6d3" stroke-width="3"/><circle cx="30" cy="30" r="9" fill="#e2462f"/><circle cx="27" cy="27" r="3" fill="#fff6ee"/></svg>',
+  trail:'<svg viewBox="0 0 60 60"><path d="M8 50C18 40 14 30 26 26S44 14 52 8" fill="none" stroke="#aeb39d" stroke-width="2.5" stroke-dasharray="3 5"/><ellipse cx="52" cy="8" rx="5" ry="3.5" fill="#e2462f"/><ellipse cx="8" cy="50" rx="5" ry="3.5" fill="#ece6d3"/></svg>',
+  lens:'<svg viewBox="0 0 60 60"><circle cx="25" cy="25" r="15" fill="none" stroke="#ece6d3" stroke-width="3.5"/><path d="M36 36L52 52" stroke="#e2462f" stroke-width="6" stroke-linecap="round"/><ellipse cx="25" cy="25" rx="5" ry="3.5" fill="#7d8c56"/></svg>',
+  map:'<svg viewBox="0 0 60 60"><path d="M6 14L22 8L38 14L54 8V46L38 52L22 46L6 52Z" fill="none" stroke="#ece6d3" stroke-width="2.5"/><path d="M22 8V46M38 14V52" stroke="#ece6d3" stroke-opacity=".4" stroke-width="2"/><path d="M40 24L48 32M48 24L40 32" stroke="#e2462f" stroke-width="3.5" stroke-linecap="round"/></svg>'
+};
+const pillars = [
+  ["eye","Reconnaissance","Envoyer ses insectes en avant pour observer un terrain, repérer les dangers et identifier les positions adverses avant l'arrivée d'une équipe."],
+  ["trail","Surveillance et pistage","Utiliser ses colonies pour observer discrètement certains individus, suivre des déplacements et recueillir des informations."],
+  ["lens","Investigation","Exploiter les observations de ses insectes pour aider à retrouver des personnes, comprendre certaines situations ou rechercher des indices."],
+  ["map","Éclaireur militaire","Intervenir en amont des opérations pour observer les positions ennemies, analyser le terrain et transmettre des renseignements aux unités engagées."]
+];
+$("#pillars").innerHTML = pillars.map(([i,h,p])=>`<div class="pil">${ico[i]}<h3>${h}</h3><p>${p}</p></div>`).join("");
+
+/* ---- objectifs ---- */
+const road = [
+  {n:"Court terme", t:"0 à 1 mois", s:"Prendre mes marques dans le clan, rencontrer ses membres, commencer mes recherches et expérimenter différentes utilisations de mes insectes pour la reconnaissance.",
+   l:["Prendre mes marques au sein du clan Aburame.","Rencontrer les différents membres du clan et comprendre leurs spécialités.","Reprendre et organiser mes premières notes scientifiques.","Établir des contacts avec les ninjas médecins et les autres spécialistes de Konoha.","Commencer des expériences simples sur le comportement de mes insectes.","Participer activement à la vie du village et aux missions."]},
+  {n:"Moyen terme", t:"1 à 3 mois", s:"Développer un registre scientifique, organiser des expériences collectives, améliorer mes capacités d'investigation et proposer mes services pour des missions d'éclaireur.",
+   l:["Mettre en place un véritable projet de recherche au sein du clan.","Développer un registre scientifique consacré aux insectes Aburame.","Organiser des expériences avec d'autres membres du clan.","Développer de nouvelles applications tactiques et utilitaires.","Mettre en place des collaborations avec d'autres joueurs.","Participer à la formation de jeunes Aburame."]},
+  {n:"Long terme", t:"3 mois et plus", s:"Développer une véritable branche scientifique au sein du clan, mettre en place un laboratoire reconnu et faire des Aburame une référence dans les domaines de la reconnaissance, de la surveillance et de la recherche.",
+   l:["Contribuer à faire évoluer durablement les connaissances scientifiques du clan.","Développer un laboratoire reconnu au sein du quartier Aburame.","Constituer un ouvrage regroupant plusieurs générations de recherches.","Transmettre ses connaissances à une nouvelle génération de chercheurs.","Développer des projets scientifiques avec les autres clans de Konoha.","Laisser une véritable contribution à l'histoire et à l'évolution du clan."]}
+];
+const roadHTML = road.map(r=>`<div class="phase"><h3>${r.n}</h3><p class="sum">${r.s}</p><ul>${r.l.map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("");
+
+const objs = [
+  {id:"perso", n:"1. Personnels", h:"Objectifs personnels", road:true,
+   d:["Chi souhaite avant tout devenir un shinobi dont les connaissances dépassent les limites traditionnelles de son clan.","Il ne cherche pas uniquement à devenir plus puissant. Il souhaite comprendre les mécanismes qui permettent aux techniques des Aburame de fonctionner et découvrir de nouvelles possibilités."],
+   l:[], a:[]},
+  {id:"clan", n:"2. Envers le clan Aburame", h:"Objectifs envers le clan Aburame",
+   d:["Chi souhaite participer activement à l'évolution du clan.","Il considère que les Aburame possèdent un potentiel scientifique considérable, mais que celui-ci pourrait être davantage exploité à travers le partage des connaissances et la multiplication des expériences."],
+   l:["Participer au développement des serres et des laboratoires du clan.","Créer un registre regroupant les différentes espèces d'insectes étudiées par les Aburame.","Encourager les jeunes membres à développer leur propre spécialisation.","Organiser des expériences collectives entre plusieurs membres du clan.","Étudier de nouvelles applications des insectes en dehors du combat.","Transmettre ses recherches aux prochaines générations.",
+    "*Développer une spécialisation autour de la reconnaissance et de l'observation.","*Faire évoluer l'image du clan en mettant davantage en avant ses compétences scientifiques et stratégiques."],
+   a:["Son ambition à long terme serait de contribuer à faire du domaine scientifique une véritable branche de développement du clan.","Les Aburame ne seraient alors plus seulement reconnus pour leurs capacités au combat, mais également pour leurs connaissances et leurs innovations."]},
+  {id:"konoha", n:"3. Envers autrui et Konoha", h:"Objectifs envers autrui et Konoha",
+   d:["Chi souhaite que ses connaissances puissent profiter à d'autres personnes que les membres de son clan.","Il considère que les découvertes scientifiques n'ont de véritable intérêt que lorsqu'elles peuvent apporter quelque chose au monde qui les entoure."],
+   l:["Collaborer avec les ninjas médecins afin d'étudier certaines propriétés des insectes.","Échanger avec les spécialistes sensoriels pour améliorer les capacités de détection.","Proposer des entraînements aux jeunes shinobis souhaitant apprendre à mieux analyser leur environnement.","Participer à des missions nécessitant de la reconnaissance et de la collecte d'informations.","Aider les autres clans à travers des collaborations scientifiques.","Développer des méthodes permettant de limiter les pertes humaines durant les missions.",
+    "*Proposer ses services pour des missions de reconnaissance.","*Participer à la surveillance de certaines zones sensibles du village.","*Développer des méthodes d'investigation permettant de recueillir des informations sans attirer l'attention.","*Aider les unités militaires à obtenir des renseignements avant une opération.","*Participer à la préparation des champs de bataille en étudiant les déplacements et les positions ennemies.","*Mettre ses connaissances au service de la protection des habitants."],
+   a:["Il souhaite également rencontrer des shinobis aux visions différentes des siennes.","Pour lui, les meilleures découvertes ne viennent pas toujours des personnes qui possèdent le plus de connaissances, mais parfois de celles qui posent les questions auxquelles personne n'avait pensé."]},
+  {id:"joueurs", n:"4. Envers les joueurs", h:"Objectifs envers les joueurs",
+   d:["L'objectif principal de Chi est de créer du RP autour de la recherche scientifique et des relations entre les personnages.","Il ne souhaite pas faire de ses expériences une activité exclusivement personnelle, mais plutôt un moyen de créer des interactions durables."],
+   l:["Proposer aux joueurs des expériences scientifiques auxquelles ils pourraient participer.","Créer des collaborations avec les joueurs médecins, scientifiques et spécialistes sensoriels.","Organiser des rencontres entre les membres du clan Aburame.","Organiser des expériences scientifiques avec les autres membres du clan.","Développer des relations entre les différents clans de Konoha.","Développer des relations avec les autres clans à travers des projets scientifiques.","Proposer des entraînements autour de la reconnaissance et de l'utilisation tactique des insectes.","Accompagner les jeunes joueurs dans leur progression RP.","Accompagner les jeunes Aburame dans leur apprentissage.","Faire évoluer ses recherches en fonction des rencontres, des événements et des découvertes réalisées en jeu.",
+    "*Proposer des missions de reconnaissance avec d'autres shinobis.","*Organiser des entraînements autour de l'observation, du pistage et de l'investigation.","*Participer à des opérations où la collecte d'informations est aussi importante que le combat."],
+   a:["L'idée est que les recherches de Chi puissent devenir un véritable moteur d'interactions RP, et non simplement un prétexte pour obtenir de nouvelles capacités."]}
+];
+$("#tabs").innerHTML = objs.map((o,i)=>`<button class="tab" role="tab" id="tab-${o.id}" aria-controls="pan-${o.id}" aria-selected="${i===0}">${o.n}</button>`).join("");
+$("#panels").innerHTML = objs.map((o,i)=>`
+  <div class="obj${i===0?" on":""}${o.road?" full":""}" role="tabpanel" id="pan-${o.id}" aria-labelledby="tab-${o.id}">
+    <div class="intro"><h3>${o.h}</h3>${o.d.map(x=>`<p style="margin-top:10px">${x}</p>`).join("")}</div>
+    ${o.road?`<div class="road">${roadHTML}</div>`:""}
+    <div>${o.l.length?`<ol>`:""}${o.l.map(x=>x[0]==="*"?`<li class="new">${x.slice(1)}</li>`:`<li>${x}</li>`).join("")}${o.l.length?`</ol>`:""}
+    ${o.a.length?`<div class="after">${o.a.map(x=>`<p>${x}</p>`).join("")}</div>`:""}</div>
+  </div>`).join("");
+const tabs = [...document.querySelectorAll(".tab")];
+const pick = t => { tabs.forEach(b=>{const on=b===t;b.setAttribute("aria-selected",on);document.getElementById(b.getAttribute("aria-controls")).classList.toggle("on",on);}); };
+tabs.forEach((t,i)=>{
+  t.addEventListener("click",()=>pick(t));
+  t.addEventListener("keydown",e=>{ if(e.key==="ArrowRight"||e.key==="ArrowLeft"){ const n=tabs[(i+(e.key==="ArrowRight"?1:tabs.length-1))%tabs.length]; pick(n); n.focus(); } });
+});
+
+/* ---- la colonie ---- */
+const cv = $("#swarm"), cx = cv.getContext("2d");
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let W=0,H=0,dpr=1,bugs=[],mouse={x:-999,y:-999},active=!still,last=0,raf=0;
+const size = () => { dpr=Math.min(devicePixelRatio||1,2); W=innerWidth; H=innerHeight; cv.width=W*dpr; cv.height=H*dpr; cx.setTransform(dpr,0,0,dpr,0,0); };
+const make = (x,y,burst) => {
+  const a = Math.random()*Math.PI*2, sp = burst ? 2.2+Math.random()*2.4 : .7+Math.random()*.8;
+  return {x, y, a, sp, base:.7+Math.random()*.8, s:.75+Math.random()*.7, ph:Math.random()*6.28, life: burst ? 420+Math.random()*300 : Infinity, burst};
+};
+const seed = () => { const n = W<600 ? 14 : 26; bugs=[]; for(let i=0;i<n;i++) bugs.push(make(Math.random()*W,Math.random()*H,false)); };
+const drawBug = (b,t) => {
+  cx.save(); cx.translate(b.x,b.y); cx.rotate(b.a); const s=b.s*(b.burst?1:1.15); cx.scale(s,s);
+  const al = b.life===Infinity ? 1 : Math.min(1,b.life/120);
+  cx.globalAlpha = al;
+  // ailes
+  const f = Math.sin(t*.06+b.ph)*.5+.5;
+  cx.fillStyle = "rgba(200,220,190,.16)";
+  cx.beginPath(); cx.ellipse(-2,-4-f*2,7,3,-.5,0,6.29); cx.fill();
+  cx.beginPath(); cx.ellipse(-2,4+f*2,7,3,.5,0,6.29); cx.fill();
+  // pattes
+  cx.strokeStyle="#060806"; cx.lineWidth=1; cx.beginPath();
+  for(let i=-1;i<=1;i++){ const w=Math.sin(t*.2+b.ph+i)*1.5; cx.moveTo(i*3,0); cx.lineTo(i*3+w,-6); cx.moveTo(i*3,0); cx.lineTo(i*3-w,6); }
+  cx.stroke();
+  // corps
+  cx.fillStyle="#070907"; cx.strokeStyle="rgba(150,170,110,.75)"; cx.lineWidth=1;
+  cx.beginPath(); cx.ellipse(-1,0,6,4,0,0,6.29); cx.fill(); cx.stroke();
+  cx.beginPath(); cx.ellipse(6,0,2.6,2.4,0,0,6.29); cx.fill(); cx.stroke();
+  cx.beginPath(); cx.moveTo(8,-1); cx.quadraticCurveTo(11,-4,13,-5); cx.moveTo(8,1); cx.quadraticCurveTo(11,4,13,5); cx.stroke();
+  cx.restore();
+};
+const tick = now => {
+  raf = 0; if(!active) { cx.clearRect(0,0,W,H); return; }
+  const t = now/16.7, dt = last ? Math.min((now-last)/16.7,3) : 1; last = now;
+  cx.clearRect(0,0,W,H);
+  for(const b of bugs){
+    // errance
+    b.a += (Math.sin(t*.013+b.ph)*.035 + (Math.random()-.5)*.08)*dt;
+    const dx=b.x-mouse.x, dy=b.y-mouse.y, d2=dx*dx+dy*dy;
+    if(d2<130*130){ const want=Math.atan2(dy,dx); let da=((want-b.a+Math.PI*3)%(Math.PI*2))-Math.PI; b.a+=da*.12*dt; b.sp=Math.min(b.sp+.25*dt,3.6); }
+    else b.sp += (b.base-b.sp)*.02*dt;
+    b.x += Math.cos(b.a)*b.sp*dt; b.y += Math.sin(b.a)*b.sp*dt;
+    if(b.life!==Infinity) b.life-=dt;
+    const m=30; if(b.x<-m) b.x=W+m; if(b.x>W+m) b.x=-m; if(b.y<-m) b.y=H+m; if(b.y>H+m) b.y=-m;
+    drawBug(b,t);
+  }
+  bugs = bugs.filter(b=>b.life>0);
+  raf = requestAnimationFrame(tick);
+};
+const start = () => { if(!raf && active){ last=0; raf=requestAnimationFrame(tick); } };
+size(); seed();
+addEventListener("resize",()=>{ size(); });
+addEventListener("pointermove",e=>{ mouse.x=e.clientX; mouse.y=e.clientY; },{passive:true});
+addEventListener("pointerleave",()=>{ mouse.x=mouse.y=-999; });
+const btn = $("#swarmBtn");
+const setBtn = () => { btn.textContent = active ? "Colonie : en vol" : "Colonie : au repos"; btn.setAttribute("aria-pressed",active); };
+btn.addEventListener("click",()=>{ active=!active; setBtn(); if(active){ if(!bugs.length) seed(); start(); } });
+$("#releaseBtn").addEventListener("click",e=>{
+  const r = document.querySelector(".plate svg").getBoundingClientRect();
+  const ox = r.left+r.width/2, oy = r.top+r.height*.55;
+  for(let i=0;i<60;i++) bugs.push(make(ox+(Math.random()-.5)*60, oy+(Math.random()-.5)*80, true));
+  if(bugs.length>220) bugs.splice(0,bugs.length-220);
+  if(!active){ active=true; setBtn(); }
+  start();
+});
+document.addEventListener("visibilitychange",()=>{ if(document.hidden){ cancelAnimationFrame(raf); raf=0; } else start(); });
+setBtn(); start();
+}
+</script>
+</body>
+</html>
