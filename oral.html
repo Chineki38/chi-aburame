@@ -100,6 +100,23 @@ details .body p{max-width:none}
 .checks li{padding:10px 0 10px 32px;border-top:1px solid var(--line);position:relative}
 .checks li:first-child{border-top:0}
 .checks li::before{content:"";position:absolute;left:4px;top:17px;width:13px;height:7px;border-left:3px solid var(--red);border-bottom:3px solid var(--red);transform:rotate(-45deg)}
+.obgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,500px),1fr));gap:14px;margin-top:24px}
+.ob{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.ob h3{margin-bottom:10px}
+.ob .dire{background:var(--paper);color:var(--pink);border-radius:8px;padding:12px 14px;font-size:16px;margin:0 0 12px}
+.ob .dire b{color:#7c2414}
+.ob p{font-size:15.5px}
+.ob details{background:#ffffff06;margin-top:8px}
+.ob summary{font-size:15px;padding:10px 14px}
+.ob details .body{padding:0 14px 12px 40px}
+.ob li{font-size:15px;padding:6px 0;border-top:1px solid #ffffff0d}
+.ob li:first-child{border-top:0}
+.ob li.ecl{color:#f3b19f}
+.terme{display:grid;gap:10px;margin-top:6px}
+.terme .ph{border-left:3px solid var(--olive);padding-left:12px}
+.terme .ph:last-child{border-left-color:var(--red)}
+.terme h4{margin:0 0 4px;font-size:16px}
+.terme p{margin:0 0 4px}
 footer{padding:28px max(5vw,16px);color:var(--mute);font-size:14px;background:#090c08}
 @media(max-width:900px){.hero .wrap,.grid2{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.dates li{grid-template-columns:minmax(0,1fr);gap:2px}.know{margin-left:0}}
@@ -112,6 +129,7 @@ footer{padding:28px max(5vw,16px);color:var(--mute);font-size:14px;background:#0
   <div class="scroll">
     <a href="#entrainement">S'entraîner</a>
     <a href="#presentation">Présentation</a>
+    <a href="#objectifs">Objectifs</a>
     <a href="#memo">Mémo dates</a>
     <a href="#clans">Les clans</a>
     <a href="#perso">Questions perso</a>
@@ -135,6 +153,7 @@ footer{padding:28px max(5vw,16px);color:var(--mute);font-size:14px;background:#0
         <select id="filtre" aria-label="Catégorie de questions">
           <option value="tout">Toutes les questions</option>
           <option value="Personnage">Personnage</option>
+          <option value="Objectifs">Objectifs</option>
           <option value="Lore">Lore</option>
           <option value="Situation">Mises en situation</option>
           <option value="Règles">Règles RP</option>
@@ -164,6 +183,15 @@ footer{padding:28px max(5vw,16px);color:var(--mute);font-size:14px;background:#0
       <p>Ce qui m'intéresse en RP, c'est de créer du jeu pour les autres : des expériences, des missions de reconnaissance, des relations entre clans, et un peu de politique, avec un personnage qui peut se tromper et apprendre des autres.</p>
       <p class="tip">Conseil : ne la récite pas mot pour mot. Retiens les 4 idées : qui il est, ce qu'il sait faire et ses limites, d'où il vient, ce que tu veux faire en RP avec lui.</p>
     </div>
+  </div>
+</section>
+
+<section class="band" id="objectifs" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="kick">Presque sûr qu'on te les demande</div>
+    <h2>Les objectifs de Chi, ses quatre cercles</h2>
+    <p class="mute" style="margin-top:14px">Le cadre crème = la phrase à dire. En dessous, le texte de ta candidature, mot pour mot. En rouge : les objectifs liés à l'éclaireur.</p>
+    <div class="obgrid" id="obgrid"></div>
   </div>
 </section>
 
@@ -297,8 +325,63 @@ const clans = [
 ];
 $("#clanlist").innerHTML = clans.map(([n,d,l])=>`<div class="clan"><h3>${n}</h3><p>${d}</p><p class="lien">Pour Chi : ${l}</p></div>`).join("");
 
+const road = [
+  {n:"Court terme", t:"0 à 1 mois", s:"Prendre mes marques dans le clan, rencontrer ses membres, commencer mes recherches et expérimenter différentes utilisations de mes insectes pour la reconnaissance.",
+   l:["Prendre mes marques au sein du clan Aburame.","Rencontrer les différents membres du clan et comprendre leurs spécialités.","Reprendre et organiser mes premières notes scientifiques.","Établir des contacts avec les ninjas médecins et les autres spécialistes de Konoha.","Commencer des expériences simples sur le comportement de mes insectes.","Participer activement à la vie du village et aux missions."]},
+  {n:"Moyen terme", t:"1 à 3 mois", s:"Développer un registre scientifique, organiser des expériences collectives, améliorer mes capacités d'investigation et proposer mes services pour des missions d'éclaireur.",
+   l:["Mettre en place un véritable projet de recherche au sein du clan.","Développer un registre scientifique consacré aux insectes Aburame.","Organiser des expériences avec d'autres membres du clan.","Développer de nouvelles applications tactiques et utilitaires.","Mettre en place des collaborations avec d'autres joueurs.","Participer à la formation de jeunes Aburame."]},
+  {n:"Long terme", t:"3 mois et plus", s:"Développer une véritable branche scientifique au sein du clan, mettre en place un laboratoire reconnu et faire des Aburame une référence dans les domaines de la reconnaissance, de la surveillance et de la recherche.",
+   l:["Contribuer à faire évoluer durablement les connaissances scientifiques du clan.","Développer un laboratoire reconnu au sein du quartier Aburame.","Constituer un ouvrage regroupant plusieurs générations de recherches.","Transmettre ses connaissances à une nouvelle génération de chercheurs.","Développer des projets scientifiques avec les autres clans de Konoha.","Laisser une véritable contribution à l'histoire et à l'évolution du clan."]}
+];
+
+const objs = [
+  {id:"perso", n:"1. Personnels", h:"Objectifs personnels", road:true,
+   d:["Chi souhaite avant tout devenir un shinobi dont les connaissances dépassent les limites traditionnelles de son clan.","Il ne cherche pas uniquement à devenir plus puissant. Il souhaite comprendre les mécanismes qui permettent aux techniques des Aburame de fonctionner et découvrir de nouvelles possibilités."],
+   l:[], a:[]},
+  {id:"clan", n:"2. Envers le clan Aburame", h:"Objectifs envers le clan Aburame",
+   d:["Chi souhaite participer activement à l'évolution du clan.","Il considère que les Aburame possèdent un potentiel scientifique considérable, mais que celui-ci pourrait être davantage exploité à travers le partage des connaissances et la multiplication des expériences."],
+   l:["Participer au développement des serres et des laboratoires du clan.","Créer un registre regroupant les différentes espèces d'insectes étudiées par les Aburame.","Encourager les jeunes membres à développer leur propre spécialisation.","Organiser des expériences collectives entre plusieurs membres du clan.","Étudier de nouvelles applications des insectes en dehors du combat.","Transmettre ses recherches aux prochaines générations.",
+    "*Développer une spécialisation autour de la reconnaissance et de l'observation.","*Faire évoluer l'image du clan en mettant davantage en avant ses compétences scientifiques et stratégiques."],
+   a:["Son ambition à long terme serait de contribuer à faire du domaine scientifique une véritable branche de développement du clan.","Les Aburame ne seraient alors plus seulement reconnus pour leurs capacités au combat, mais également pour leurs connaissances et leurs innovations."]},
+  {id:"konoha", n:"3. Envers autrui et Konoha", h:"Objectifs envers autrui et Konoha",
+   d:["Chi souhaite que ses connaissances puissent profiter à d'autres personnes que les membres de son clan.","Il considère que les découvertes scientifiques n'ont de véritable intérêt que lorsqu'elles peuvent apporter quelque chose au monde qui les entoure."],
+   l:["Collaborer avec les ninjas médecins afin d'étudier certaines propriétés des insectes.","Échanger avec les spécialistes sensoriels pour améliorer les capacités de détection.","Proposer des entraînements aux jeunes shinobis souhaitant apprendre à mieux analyser leur environnement.","Participer à des missions nécessitant de la reconnaissance et de la collecte d'informations.","Aider les autres clans à travers des collaborations scientifiques.","Développer des méthodes permettant de limiter les pertes humaines durant les missions.",
+    "*Proposer ses services pour des missions de reconnaissance.","*Participer à la surveillance de certaines zones sensibles du village.","*Développer des méthodes d'investigation permettant de recueillir des informations sans attirer l'attention.","*Aider les unités militaires à obtenir des renseignements avant une opération.","*Participer à la préparation des champs de bataille en étudiant les déplacements et les positions ennemies.","*Mettre ses connaissances au service de la protection des habitants."],
+   a:["Il souhaite également rencontrer des shinobis aux visions différentes des siennes.","Pour lui, les meilleures découvertes ne viennent pas toujours des personnes qui possèdent le plus de connaissances, mais parfois de celles qui posent les questions auxquelles personne n'avait pensé."]},
+  {id:"joueurs", n:"4. Envers les joueurs", h:"Objectifs envers les joueurs",
+   d:["L'objectif principal de Chi est de créer du RP autour de la recherche scientifique et des relations entre les personnages.","Il ne souhaite pas faire de ses expériences une activité exclusivement personnelle, mais plutôt un moyen de créer des interactions durables."],
+   l:["Proposer aux joueurs des expériences scientifiques auxquelles ils pourraient participer.","Créer des collaborations avec les joueurs médecins, scientifiques et spécialistes sensoriels.","Organiser des rencontres entre les membres du clan Aburame.","Organiser des expériences scientifiques avec les autres membres du clan.","Développer des relations entre les différents clans de Konoha.","Développer des relations avec les autres clans à travers des projets scientifiques.","Proposer des entraînements autour de la reconnaissance et de l'utilisation tactique des insectes.","Accompagner les jeunes joueurs dans leur progression RP.","Accompagner les jeunes Aburame dans leur apprentissage.","Faire évoluer ses recherches en fonction des rencontres, des événements et des découvertes réalisées en jeu.",
+    "*Proposer des missions de reconnaissance avec d'autres shinobis.","*Organiser des entraînements autour de l'observation, du pistage et de l'investigation.","*Participer à des opérations où la collecte d'informations est aussi importante que le combat."],
+   a:["L'idée est que les recherches de Chi puissent devenir un véritable moteur d'interactions RP, et non simplement un prétexte pour obtenir de nouvelles capacités."]}
+];
+const dire = {
+  perso:"Il ne cherche pas seulement à devenir plus fort : il veut <b>comprendre comment marchent les techniques Aburame</b>. Court terme : prendre ses marques et commencer ses recherches. Moyen terme : un registre et des expériences à plusieurs. Long terme : un laboratoire reconnu et une branche scientifique dans le clan.",
+  clan:"Faire de la science <b>une vraie branche du clan</b> : serres et laboratoires, registre des espèces, expériences en commun, jeunes qui se spécialisent, et une image du clan qui ne soit plus seulement celle de combattants froids.",
+  konoha:"Que son savoir <b>serve aux autres</b> : médecins, spécialistes sensoriels, missions de reconnaissance, surveillance des zones sensibles, et moins de pertes pendant les missions.",
+  joueurs:"Créer <b>du RP pour les autres</b> : des expériences auxquelles on participe, des missions de reconnaissance, des entraînements d'observation et de pistage, et accompagner les nouveaux. Ses recherches évoluent avec ce qui se passe en jeu."
+};
+const liste = l => `<ul>${l.map(x=>x.startsWith("*")?`<li class="ecl">${x.slice(1)}</li>`:`<li>${x}</li>`).join("")}</ul>`;
+$("#obgrid").innerHTML = objs.map(o=>{
+  let corps = o.d.map(x=>`<p>${x}</p>`).join("");
+  if(o.road){
+    corps += `<div class="terme">${road.map(r=>`<div class="ph"><h4>${r.n}</h4><p>${r.s}</p><details><summary>Le détail</summary><div class="body">${liste(r.l)}</div></details></div>`).join("")}</div>`;
+  } else {
+    corps += `<details><summary>Tous les points de ta candidature</summary><div class="body">${liste(o.l)}</div></details>` + o.a.map(x=>`<p style="margin-top:10px">${x}</p>`).join("");
+  }
+  return `<div class="ob"><h3>${o.h}</h3><p class="dire">${dire[o.id]}</p>${corps}</div>`;
+}).join("");
+
 /* questions : cat, q, réponse, pourquoi */
 const Q = [
+  ["Objectifs","Quels sont les objectifs de ton personnage ?","Je les range en quatre cercles. <b>Lui</b> : comprendre comment fonctionnent les techniques Aburame, pas seulement devenir plus fort. <b>Son clan</b> : faire de la science une vraie branche du clan. <b>Konoha</b> : que son savoir serve aux autres, surtout en reconnaissance. <b>Les joueurs</b> : créer du RP autour de la recherche et des relations entre persos.","Donne les 4 cercles en une phrase chacun, puis laisse le recruteur choisir lequel creuser."],
+  ["Objectifs","Que veut-il faire à court terme, en arrivant en jeu ?","Prendre ses marques dans le clan, rencontrer ses membres et leurs spécialités, reprendre ses notes, établir des contacts avec les médecins et les autres spécialistes, commencer des expériences simples sur ses insectes, et participer aux missions.",""],
+  ["Objectifs","Et à moyen terme ?","Monter un vrai projet de recherche dans le clan, avec un registre des insectes Aburame, des expériences avec d'autres membres, de nouvelles applications tactiques, des collaborations avec d'autres joueurs, et la formation de jeunes Aburame.",""],
+  ["Objectifs","Et à long terme ?","Une branche scientifique dans le clan, un laboratoire reconnu dans le quartier Aburame, un ouvrage qui réunit plusieurs générations de recherches, des projets avec les autres clans, et faire des Aburame une référence en reconnaissance, surveillance et recherche.",""],
+  ["Objectifs","Un laboratoire reconnu, ce n'est pas trop ambitieux ?","C'est un objectif à long terme, pas un acquis. Il passe par le RP avec les autres : des expériences, des collaborations, l'accord des anciens. Il peut échouer ou prendre une autre forme selon ce qui se passe en jeu. Ce qui compte, c'est le chemin.","Montre que tu ne veux rien obtenir sans le jouer."],
+  ["Objectifs","Que veut-il apporter à son clan ?","Développer les serres et les laboratoires, créer un registre des espèces, encourager les jeunes à se spécialiser, faire des expériences à plusieurs, chercher des usages des insectes hors du combat, transmettre ses recherches. Et changer l'image du clan, pour qu'on le reconnaisse aussi pour son savoir.",""],
+  ["Objectifs","Que veut-il apporter au village ?","Travailler avec les médecins et les spécialistes sensoriels, former les jeunes shinobis à analyser leur environnement, faire des missions de reconnaissance et de surveillance, aider les unités avant une opération, limiter les pertes humaines et protéger les habitants.",""],
+  ["Objectifs","Comment tes objectifs créent-ils du RP pour les autres ?","Ses recherches ne sont pas un jeu solo : il propose des expériences auxquelles d'autres participent, des missions de reconnaissance en groupe, des entraînements d'observation et de pistage, il accompagne les nouveaux et les jeunes Aburame, et ses recherches changent selon les rencontres et les événements.","L'idée de ta candidature : un moteur d'interactions, pas un prétexte pour de nouveaux pouvoirs."],
+  ["Objectifs","Ses objectifs de partage ne vont-ils pas contre le secret du clan ?","Il partage les applications, ce qui sauve des vies ou sert le village, jamais les secrets qui font la force du clan (sa règle depuis l'an 83). Convaincre les anciens fait partie de son RP : ce n'est pas gagné d'avance.",""],
   ["Personnage","Présente-moi ton personnage en quelques phrases.","Jōnin de 31 ans du clan Aburame, chercheur autant que soldat. Il étudie les insectes qu'il porte pour les comprendre, et s'en sert comme éclaireur : reconnaissance, surveillance, investigation, surtout vers la frontière de Suna. Il veut que le clan mette son savoir en commun, sans livrer ses secrets.","Va à l'essentiel, puis laisse le recruteur creuser."],
   ["Personnage","Pourquoi le rang de Jōnin directement ?","Parce que son histoire a 20 ans de missions derrière elle (Genin en l'an 69, Jōnin en l'an 86) et que son rôle demande de la responsabilité : mener des reconnaissances, former des jeunes. Mais <b>Jōnin n'est pas une fin</b> : il n'a pas toutes les réponses, il peut échouer et apprendre. Si le staff préfère un rang plus bas, je peux adapter.","Montrer que tu n'es pas accroché au grade rassure beaucoup."],
   ["Personnage","Qu'est-ce qui le rend différent des autres Aburame ? Tout le clan fait déjà des expériences.","Oui, tout le clan travaille dans les serres. Ce qui change chez Chi, c'est ce qu'il veut en faire : <b>mettre les recherches en commun</b> (un registre des espèces au lieu que chacun garde ses notes), les appliquer à la reconnaissance, et les faire servir au village.","Piège classique : ne dis pas qu'il est le seul scientifique du clan."],
