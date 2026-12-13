@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oral Chi Aburame</title>
+<meta name="claude:search" content="Fiche de préparation à un entretien vocal de whitelist pour un serveur de jeu de rôle Naruto, autour d'un personnage du clan Aburame. On s'entraîne avec des cartes question-réponse, on relit une présentation à dire, un mémo des dates, des mises en situation et des règles RP. Fond sombre vert forêt et fiches couleur parchemin, comme un carnet de révision.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0f140f;--bg2:#151c14;--card:#1a2219;--line:#2c3829;--ink:#ece6d3;--mute:#aeb39d;--olive:#93a463;--red:#e2462f;--paper:#e9e1c8;--pink:#1d1a12}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Zen Kaku Gothic New","Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Shippori Mincho B1","Yu Mincho",Georgia,serif;font-weight:800;line-height:1.1;margin:0}
+h2{font-size:clamp(28px,4vw,42px);max-width:24ch}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 12px;max-width:70ch}
+ul{margin:0;padding:0;list-style:none}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px);overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto}
+.alt{background:var(--bg2)}
+.kick{color:var(--olive);font-weight:700;font-size:15px;margin-bottom:10px}
+.lead{font-size:18px}
+.mute{color:var(--mute)}
+nav{background:#0b0f0bee;border-bottom:1px solid var(--line);position:relative;z-index:5}
+nav .in{display:flex;gap:16px;align-items:center;padding:0 max(5vw,16px)}
+.brand{font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:18px;flex:none;display:flex;gap:10px;align-items:center;padding:10px 0}
+.seal{display:inline-grid;place-items:center;width:32px;height:32px;background:var(--red);color:#fff4ea;border-radius:6px;transform:rotate(-4deg)}
+.scroll{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.scroll a{flex:none;color:var(--mute);text-decoration:none;padding:14px 10px;font-size:15px;border-bottom:2px solid transparent}
+.scroll a:hover,.scroll a:focus-visible{color:var(--ink);border-bottom-color:var(--red);outline:none}
+@media(min-width:900px){nav{position:sticky;top:0}}
+
+/* entraînement */
+.hero{background:radial-gradient(110% 90% at 80% 30%,#1f2a1a,#0d110c 70%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,72px)}
+.hero h1 small{display:block;font-size:.32em;color:var(--olive);margin-bottom:8px}
+.steps{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0}
+.steps span{padding:6px 12px;border-radius:999px;border:1px solid var(--line);font-size:14px;color:var(--mute)}
+.steps span.on{background:var(--red);border-color:var(--red);color:#fff6ee;font-weight:700}
+.trainer{background:var(--paper);color:var(--pink);border-radius:6px;padding:clamp(20px,3vw,32px);box-shadow:0 24px 50px #0008;min-height:380px;display:flex;flex-direction:column;gap:14px}
+.tbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.tbar select{font:500 16px "Zen Kaku Gothic New",sans-serif;min-height:44px;border-radius:8px;border:1px solid #0003;background:#fff8e6;color:var(--pink);padding:0 10px}
+.count{font-size:14px;color:#5a553f}
+.cat{display:inline-block;background:#2c3420;color:#e9e1c8;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;align-self:flex-start}
+#q{font-family:"Shippori Mincho B1",serif;font-size:clamp(22px,2.6vw,28px);line-height:1.25;font-weight:800}
+#a{border-top:1px dashed #0003;padding-top:14px;font-size:16.5px;display:none}
+#a.on{display:block}
+#a p{max-width:none}
+#a b{color:#7c2414}
+.tbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.btn{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #0003;background:#fff8e6;color:var(--pink);font:700 15px "Zen Kaku Gothic New",sans-serif;cursor:pointer}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff6ee}
+.btn:focus-visible,.trainer select:focus-visible{outline:3px solid #2c3420;outline-offset:2px}
+.know{margin-left:auto;display:flex;gap:8px}
+
+/* blocs */
+.pitch{margin-top:22px;background:var(--paper);color:var(--pink);border-radius:6px;padding:clamp(20px,3vw,34px);font-size:18px;line-height:1.7;max-width:900px;box-shadow:0 18px 40px #0007}
+.pitch p{max-width:none}
+.pitch .tip{font-size:14.5px;color:#5a553f;border-top:1px dashed #0003;padding-top:12px;margin:14px 0 0}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);margin-top:24px}
+.dates{margin-top:24px;display:grid;gap:0;border-left:3px solid var(--line);padding-left:0}
+.dates li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:10px 0 10px 18px;border-bottom:1px solid #ffffff0d;position:relative}
+.dates li::before{content:"";position:absolute;left:-7px;top:18px;width:11px;height:11px;border-radius:50%;background:var(--olive)}
+.dates li.chi::before{background:var(--red)}
+.dates b{font-family:"Shippori Mincho B1",serif;color:var(--olive)}
+.dates li.chi b{color:#f08a76}
+.legend{font-size:14px;color:var(--mute);margin-top:10px}
+.clans{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin-top:22px}
+.clan{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.clan h3{font-size:18px;margin-bottom:6px}
+.clan p{font-size:15px;margin:0}
+.clan .lien{margin-top:8px;font-size:14.5px;color:#cbd69f}
+.qa{margin-top:22px;display:grid;gap:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px}
+summary{cursor:pointer;padding:14px 18px;font-weight:700;list-style:none;display:flex;gap:12px;align-items:flex-start}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";font-family:"Shippori Mincho B1",serif;color:var(--red);font-size:20px;line-height:1;flex:none;width:14px}
+details[open] summary::before{content:"−"}
+summary:focus-visible{outline:2px solid var(--red);border-radius:12px}
+details .body{padding:0 18px 16px 44px}
+details .body p{max-width:none}
+.why{font-size:14.5px;color:var(--mute);border-left:3px solid var(--olive);padding-left:12px;margin-top:6px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;margin-top:22px}
+.rule{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.rule h3{font-size:18px;color:#f3b19f;margin-bottom:6px}
+.rule p{font-size:15px;margin:0 0 8px}
+.rule .chi{font-size:14.5px;color:#cbd69f;margin:0}
+.warn{margin-top:16px;background:#2a160f;border:1px solid #5a2a1c;border-radius:12px;padding:16px 20px}
+.warn p{margin:0;max-width:none}
+.fill{margin-top:22px;display:grid;gap:10px}
+.fill label{display:block;font-weight:700;margin-bottom:6px}
+.fill textarea{width:100%;min-height:76px;font:16px/1.5 "Zen Kaku Gothic New",sans-serif;background:#0b0f0b;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;resize:vertical}
+.fill textarea:focus-visible{outline:2px solid var(--olive)}
+.fill .hint{font-size:14px;color:var(--mute);margin:4px 0 0}
+.checks li{padding:10px 0 10px 32px;border-top:1px solid var(--line);position:relative}
+.checks li:first-child{border-top:0}
+.checks li::before{content:"";position:absolute;left:4px;top:17px;width:13px;height:7px;border-left:3px solid var(--red);border-bottom:3px solid var(--red);transform:rotate(-45deg)}
+footer{padding:28px max(5vw,16px);color:var(--mute);font-size:14px;background:#090c08}
+@media(max-width:900px){.hero .wrap,.grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.dates li{grid-template-columns:minmax(0,1fr);gap:2px}.know{margin-left:0}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Sections"><div class="in">
+  <span class="brand"><span class="seal">油</span>Oral · Chi Aburame</span>
+  <div class="scroll">
+    <a href="#entrainement">S'entraîner</a>
+    <a href="#presentation">Présentation</a>
+    <a href="#memo">Mémo dates</a>
+    <a href="#clans">Les clans</a>
+    <a href="#perso">Questions perso</a>
+    <a href="#situations">Mises en situation</a>
+    <a href="#regles">Règles RP</a>
+    <a href="#hrp">Questions HRP</a>
+    <a href="#jourj">Jour J</a>
+  </div>
+</div></nav>
+
+<header class="band hero" id="entrainement">
+  <div class="wrap">
+    <div>
+      <h1><small>Entretien vocal · Whitelist Void RP</small>Prépare ton oral</h1>
+      <p class="lead" style="margin-top:14px">Le launcher Void RP décrit le parcours ainsi : candidature, revue écrite, créneau, puis <b>entretien vocal</b> avec un recruteur différent de celui qui a lu ton écrit. Il découvre peut-être ton dossier : tu dois pouvoir tout raconter sans le relire.</p>
+      <div class="steps"><span>Candidature</span><span>Revue écrite</span><span>Créneau</span><span class="on">Entretien vocal</span><span>Validé</span></div>
+      <p class="mute">Tire une question, réponds à voix haute comme si tu étais en vocal, puis compare avec la réponse proposée. Les réponses sont des pistes : dis-les avec tes mots.</p>
+    </div>
+    <div class="trainer" aria-live="polite">
+      <div class="tbar">
+        <select id="filtre" aria-label="Catégorie de questions">
+          <option value="tout">Toutes les questions</option>
+          <option value="Personnage">Personnage</option>
+          <option value="Lore">Lore</option>
+          <option value="Situation">Mises en situation</option>
+          <option value="Règles">Règles RP</option>
+        </select>
+        <span class="count" id="count"></span>
+      </div>
+      <span class="cat" id="cat"></span>
+      <div id="q"></div>
+      <div id="a"></div>
+      <div class="tbtns">
+        <button class="btn red" type="button" id="voir">Voir la réponse</button>
+        <button class="btn" type="button" id="suiv">Question suivante</button>
+        <span class="know"><button class="btn" type="button" id="su">Je savais</button></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="presentation">
+  <div class="wrap">
+    <div class="kick">À dire en une minute environ</div>
+    <h2>Ta présentation, quand le recruteur dit « présente-moi ton personnage »</h2>
+    <div class="pitch">
+      <p>Chi Aburame, c'est un Jōnin de Konoha de 31 ans, du clan Aburame. Comme tout Aburame, il porte une colonie d'insectes qui se nourrit de son chakra, mais lui s'intéresse surtout à les <b>comprendre</b> : leur comportement, leur sensibilité au chakra, leurs limites.</p>
+      <p>Sa spécialité, c'est l'éclaireur scientifique : il utilise ses recherches pour la reconnaissance, la surveillance et l'investigation, surtout à la frontière avec Suna, où la guerre ne s'est jamais vraiment arrêtée. Ses insectes ne voient pas tout, ses informations sont partielles et doivent être interprétées.</p>
+      <p>Enfant, il a vécu la guerre caché dans les serres du clan, et c'est là qu'il a commencé son carnet. Aujourd'hui, il veut que le clan mette son savoir en commun, avec un registre des espèces et des collaborations avec les médecins et les autres clans, sans jamais livrer les secrets du clan.</p>
+      <p>Ce qui m'intéresse en RP, c'est de créer du jeu pour les autres : des expériences, des missions de reconnaissance, des relations entre clans, et un peu de politique, avec un personnage qui peut se tromper et apprendre des autres.</p>
+      <p class="tip">Conseil : ne la récite pas mot pour mot. Retiens les 4 idées : qui il est, ce qu'il sait faire et ses limites, d'où il vient, ce que tu veux faire en RP avec lui.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="memo">
+  <div class="wrap">
+    <div class="kick">À connaître par cœur</div>
+    <h2>Les dates du lore, et celles de Chi en rouge</h2>
+    <div class="grid2">
+      <ul class="dates" id="dates"></ul>
+      <div>
+        <h3 style="margin-top:24px">Ce qu'il faut savoir sur les Aburame</h3>
+        <ul class="checks" style="margin-top:10px">
+          <li>Ils ont rejoint Konoha en l'an 16, après les Nara et les Hyūga, et vivent dans un quartier à l'écart.</li>
+          <li>Pendant la Troisième Grande Guerre, ils se sont dissimulés : bien moins de pertes que les autres, et ils sont devenus le clan le plus nombreux.</li>
+          <li>Ils gardent leurs travaux secrets, même pour les autorités du village.</li>
+          <li>Leur vrai terrain, ce sont les serres et les laboratoires : ils y font des expériences sur leurs insectes.</li>
+          <li>Réputation : rusés, calculateurs, froids. Ils n'ont jamais cherché à la corriger.</li>
+          <li>Leur nombre leur donne un poids que les autres clans regardent avec méfiance.</li>
+        </ul>
+        <h3 style="margin-top:22px">Kaen Akabane, le Hokage</h3>
+        <p class="mute" style="margin-top:8px">Ninja sans clan, héros de guerre, choisi en l'an 65 par les daimyos pour que personne ne l'accuse de favoritisme. Les clans se battent en silence pour le chapeau : certains pensent qu'il revient à un membre de clan, d'autres soutiennent Kaen.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="clans">
+  <div class="wrap">
+    <div class="kick">Konoha, les cinq clans majeurs</div>
+    <h2>Les autres clans, et ce que Chi peut faire avec eux</h2>
+    <div class="clans" id="clanlist"></div>
+  </div>
+</section>
+
+<section class="band alt" id="perso">
+  <div class="wrap">
+    <div class="kick">Questions sur ton personnage</div>
+    <h2>Ce qu'un recruteur risque de te demander sur Chi</h2>
+    <div class="qa" id="qa-perso"></div>
+  </div>
+</section>
+
+<section class="band" id="situations">
+  <div class="wrap">
+    <div class="kick">Mises en situation</div>
+    <h2>Ce que ferait Chi, et pourquoi c'est la bonne réponse</h2>
+    <p class="mute" style="margin-top:14px">Le recruteur peut te mettre dans une scène et te demander comment ton personnage réagit. Il regarde surtout si tu restes cohérent et si tu laisses du jeu aux autres.</p>
+    <div class="qa" id="qa-sit"></div>
+  </div>
+</section>
+
+<section class="band alt" id="regles">
+  <div class="wrap">
+    <div class="kick">Règles RP</div>
+    <h2>Les notions qu'on te demandera presque à coup sûr</h2>
+    <div class="warn"><p>Ce sont les règles habituelles des serveurs RP. Je n'ai pas le règlement de Void RP : <b>relis-le avant l'oral</b>, il peut avoir ses propres termes ou ses propres sanctions. Le QCM de l'écrit en reprenait sûrement une partie : relis aussi ta correction dans l'onglet Whitelist.</p></div>
+    <div class="rules" id="rules"></div>
+  </div>
+</section>
+
+<section class="band" id="hrp">
+  <div class="wrap">
+    <div class="kick">Questions hors RP</div>
+    <h2>Ce que tu dois préparer toi-même</h2>
+    <p class="mute" style="margin-top:14px">Je ne peux pas répondre à ta place. Écris tes réponses ici pour les avoir sous les yeux : elles restent seulement dans ton navigateur.</p>
+    <div class="fill" id="fill"></div>
+  </div>
+</section>
+
+<section class="band alt" id="jourj">
+  <div class="wrap">
+    <div class="kick">Le jour de l'entretien</div>
+    <h2>Avant et pendant l'appel</h2>
+    <div class="grid2">
+      <div>
+        <h3>Avant</h3>
+        <ul class="checks" style="margin-top:10px">
+          <li>Teste ton micro dans le launcher (il demande l'accès au micro pour l'entretien).</li>
+          <li>Sois dans un endroit calme, sans musique ni bruit derrière.</li>
+          <li>Garde ta page de candidature ouverte et cette fiche à côté.</li>
+          <li>Relis le règlement de Void RP et la correction de ton QCM.</li>
+          <li>Arrive à l'heure du créneau : le launcher précise de se présenter à l'heure prévue.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Pendant</h3>
+        <ul class="checks" style="margin-top:10px">
+          <li>Parle calmement, fais des réponses courtes, puis développe si on te le demande.</li>
+          <li>Si tu ne sais pas une chose du lore, dis-le franchement plutôt que d'inventer.</li>
+          <li>Si on te demande de jouer une scène, parle comme Chi : posé, précis, un peu distant.</li>
+          <li>Montre que tu laisses de la place aux autres : limites des insectes, pas de métagaming.</li>
+          <li>Sur la nuit de l'an 70, propose de faire valider cette partie par le staff.</li>
+          <li>À la fin, pose une ou deux questions (voir la dernière carte des questions perso).</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>Fiche personnelle de révision. Personnage et textes : candidature de Chi Aburame. Lore : page lore du launcher Void RP.</footer>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+
+const dates = [
+  ["An 0","Uzushio, premier village, fondé par les Uzumaki."],
+  ["An 15","Konoha fondé par Hashirama Senju et Madara Uchiha ; les Nara rejoignent en premier."],
+  ["An 16","Les Aburame rejoignent Konoha (après les Nara et les Hyūga)."],
+  ["An 57","Naissance de Chi.",1],
+  ["An 59","Début de la Troisième Grande Guerre : un Senju déserteur vole l'épée du Dieu de la Foudre à Kumo."],
+  ["An 61","Chi, 4 ans, caché avec le clan dans les serres.",1],
+  ["An 63","Chi entre à l'Académie.",1],
+  ["An 64","Kumo et Suna capitulent ; Hiruzen Sarutobi tombe ; traité de l'an 64."],
+  ["An 65","Kaen Akabane devient Hokage, Nagumo devient Kazekage (deux ninjas sans clan)."],
+  ["An 69","Chi devient Genin.",1],
+  ["An 70","Attaque du quartier Uchiha par des ninjas portant le bandeau de la Feuille."],
+  ["An 73","Chi devient Chūnin ; échec dans le désert en l'an 75.",1],
+  ["An 81","Chi devient Tokubetsu Jōnin ; le secret du clan en l'an 83.",1],
+  ["An 86","Chi devient Jōnin ; embuscade évitée en l'an 87.",1],
+  ["An 88","Aujourd'hui. Chi a 31 ans."]
+];
+$("#dates").innerHTML = dates.map(([d,t,c])=>`<li${c?' class="chi"':''}><b>${d}</b><span>${t}</span></li>`).join("");
+
+const clans = [
+  ["Senju","Grands vainqueurs de la guerre, protecteurs du village, proches du peuple, souvent pressentis pour le chapeau. Leur tache : le déserteur de l'an 59 était un Senju.","Des alliés naturels pour tout ce qui protège les habitants."],
+  ["Uchiha","Presque éteints après l'attaque de l'an 70, survivants menés par Shiro Uchiha, qui veulent se venger. Ils dirigeaient la police du village.","Terrain très sensible : les notes de Chi sur l'an 70 pourraient les intéresser, ou les mettre en colère."],
+  ["Hyūga","Presque disparus pendant la guerre ; le chef Kozuki a été assassiné trois ans après la paix. Aujourd'hui dirigés par Hayato. Byakugan, branches principale et secondaire.","Le Byakugan et les insectes se complètent pour la détection : collaboration possible, avec prudence."],
+  ["Nara","Stratèges du village, bibliothèque vivante (médecine, botanique, tactique). Chef actuel : Shikaro, qui veut repeupler le clan.","Le partenaire idéal pour le registre des espèces et les études sur les plantes et les insectes."],
+  ["Aburame","Son clan : nombreux, secret, rusé, regardé avec méfiance.","Sa tension à lui : partager les applications, jamais les secrets."]
+];
+$("#clanlist").innerHTML = clans.map(([n,d,l])=>`<div class="clan"><h3>${n}</h3><p>${d}</p><p class="lien">Pour Chi : ${l}</p></div>`).join("");
+
+/* questions : cat, q, réponse, pourquoi */
+const Q = [
+  ["Personnage","Présente-moi ton personnage en quelques phrases.","Jōnin de 31 ans du clan Aburame, chercheur autant que soldat. Il étudie les insectes qu'il porte pour les comprendre, et s'en sert comme éclaireur : reconnaissance, surveillance, investigation, surtout vers la frontière de Suna. Il veut que le clan mette son savoir en commun, sans livrer ses secrets.","Va à l'essentiel, puis laisse le recruteur creuser."],
+  ["Personnage","Pourquoi le rang de Jōnin directement ?","Parce que son histoire a 20 ans de missions derrière elle (Genin en l'an 69, Jōnin en l'an 86) et que son rôle demande de la responsabilité : mener des reconnaissances, former des jeunes. Mais <b>Jōnin n'est pas une fin</b> : il n'a pas toutes les réponses, il peut échouer et apprendre. Si le staff préfère un rang plus bas, je peux adapter.","Montrer que tu n'es pas accroché au grade rassure beaucoup."],
+  ["Personnage","Qu'est-ce qui le rend différent des autres Aburame ? Tout le clan fait déjà des expériences.","Oui, tout le clan travaille dans les serres. Ce qui change chez Chi, c'est ce qu'il veut en faire : <b>mettre les recherches en commun</b> (un registre des espèces au lieu que chacun garde ses notes), les appliquer à la reconnaissance, et les faire servir au village.","Piège classique : ne dis pas qu'il est le seul scientifique du clan."],
+  ["Personnage","Les Aburame gardent tout secret. Comment Chi peut-il vouloir partager ?","Il a une règle depuis l'an 83 : <b>partager ce qui sauve une vie ou sert le village, jamais les secrets qui font la force du clan</b>. Il a déjà été repris par un ancien pour ça. Une partie du clan le regarde de travers : c'est une tension que j'aimerais jouer.","Tu montres que tu connais le lore et que tu en fais du RP."],
+  ["Personnage","Ses insectes ne sont-ils pas trop puissants pour espionner ?","Non : ils ont des limites. Ils perçoivent des chakras et des mouvements, pas des conversations précises. La chaleur et la sécheresse les épuisent (son échec dans le désert). Leurs observations sont partielles, parfois fausses, et il doit les interpréter. Et il n'apprend <b>que ce que la scène permet</b>, jamais par du hors RP.","C'est LA question qui vérifie que tu n'es pas powergamer."],
+  ["Personnage","Quelle est sa position sur le Hokage Kaen Akabane ?","À toi de choisir avant l'oral. Une piste cohérente : il respecte Kaen et sert le village en tant que Jōnin, mais en Aburame prudent il observe tout le monde, Hokage compris, et ne prend pas parti publiquement dans la lutte pour le chapeau.","Le recruteur veut voir que tu sais que les clans se disputent le chapeau."],
+  ["Personnage","Que s'est-il passé pour lui la nuit de l'an 70 ?","Ses insectes ont senti des chakras nombreux et rapides avant les cris du quartier Uchiha. Il a tout noté, les anciens lui ont ordonné de se taire, il a obéi mais garde ses pages. Il ne sait pas ce qu'il a perçu. Je ne nomme aucun coupable, et <b>je laisse le staff décider</b> si ce fil peut être joué.","Dis-le toi-même avant qu'on te le reproche."],
+  ["Personnage","Quels sont ses défauts ?","Perfectionniste, têtu sur ses hypothèses, réservé, il réfléchit trop avant d'agir et il est exigeant avec les autres. En jeu, ça veut dire qu'il peut rater une occasion en analysant trop, ou se brouiller avec quelqu'un de moins rigoureux.","Donne un exemple de scène où un défaut lui coûte quelque chose."],
+  ["Personnage","Comment vas-tu créer du RP pour les autres ?","Proposer des expériences auxquelles d'autres joueurs participent, des missions de reconnaissance en équipe, des entraînements d'observation et de pistage, former les jeunes Aburame, travailler avec les médecins, les Nara ou les Hyūga, et un fil politique sur la place du clan à Konoha.","Insiste sur « pour les autres » : c'est ce qu'on veut entendre."],
+  ["Personnage","Qui est sa famille ? Son maître ? Son équipe de Genin ?","Pas encore écrit dans la candidature : <b>décide-le avant l'oral</b>. Par exemple un parent chercheur dans les serres, un ancien du clan qui l'a repris en l'an 83, un coéquipier de Genin mort ou toujours en vie. Laisse de la place pour des joueurs.","Avoir une réponse prête évite le blanc."],
+  ["Personnage","Tu as une question pour nous ?","Par exemple : « Y a-t-il déjà des joueurs Aburame avec qui je pourrais construire le registre ou le laboratoire ? », ou « Le staff est-il d'accord pour que j'exploite un fil autour de l'an 70 ? »","Une bonne question montre que tu penses déjà au jeu en commun."],
+
+  ["Lore","En quelle année sommes-nous, et que s'est-il passé de marquant récemment ?","L'an 88. La Troisième Grande Guerre (an 59 à 64), Kaen Akabane Hokage depuis l'an 65, l'attaque du quartier Uchiha en l'an 70, et une guerre silencieuse avec Suna aux frontières.",""],
+  ["Lore","Pourquoi les Aburame sont-ils regardés avec méfiance ?","Ils ont traversé la guerre en se cachant, avec peu de pertes, sont devenus le clan le plus nombreux, gardent leurs travaux secrets même pour les autorités, et ont une réputation de ruse et de froideur qu'ils n'ont jamais cherché à corriger.",""],
+  ["Lore","Qui est le Hokage, et pourquoi lui ?","Kaen Akabane, un ninja sans clan, héros de la guerre, choisi en l'an 65 par les daimyos du Feu et du Vent pour que personne ne l'accuse de favoritisme entre les clans.",""],
+  ["Lore","Quelle est la situation avec Suna ?","Officiellement la guerre est finie depuis l'an 64. Officieusement non : le traité ne parlait que de l'épée et du déserteur, les deux villages reforment leurs armées et s'affrontent en silence dans les plaines, les déserts et les zones riches en ressources. Kazekage : Nagumo, sans clan lui aussi.",""],
+  ["Lore","Comment la Troisième Grande Guerre a-t-elle commencé ?","En l'an 59, un Senju déserteur de Konoha vole l'épée du Dieu de la Foudre, le trésor de Kumo, et tue un commandant. Kumo se venge, Konoha déclare la guerre ; Suna rejoint Kumo, Iwa se range avec Konoha, Kiri reste à l'écart.",""],
+  ["Lore","Que s'est-il passé en l'an 70 ?","Le quartier Uchiha a été attaqué de nuit par des ninjas portant le bandeau de la Feuille. Trahison interne ou attaque extérieure : personne ne sait. Les survivants, menés par Shiro Uchiha, veulent se venger.",""],
+  ["Lore","Cite les cinq clans majeurs de Konoha.","Senju, Uchiha, Hyūga, Nara et Aburame.",""],
+
+  ["Situation","En reconnaissance à la frontière, tes insectes repèrent un camp de Suna. Que fais-tu ?","Il ne fonce pas. Il observe : combien de chakras, quels mouvements, depuis quand. Il garde une distance de sécurité, puis rentre faire son rapport à son chef de mission ou au village, en précisant ce qui est sûr et ce qui est supposé. Il ne déclenche pas de combat seul.","Montre la prudence, le rapport et les limites des infos."],
+  ["Situation","Un Uchiha accuse ton clan d'être mêlé à l'attaque de l'an 70.","Chi reste calme, ne s'énerve pas et ne nie pas en bloc : il répond qu'il ne sait pas tout, qu'il comprend sa colère, et il observe sa réaction. Selon la confiance, il pourrait plus tard évoquer ses notes, mais pas devant tout le monde ni sans réfléchir aux conséquences pour son clan.","Une scène tendue jouée sans escalade gratuite, avec un fil pour la suite."],
+  ["Situation","Un ancien du clan t'interdit de partager une découverte avec un médecin, mais un blessé va mourir.","Il partage ce qui sauve le blessé, comme en l'an 83, mais seulement ce qui est utile au soin, pas le secret de la technique. Puis il assume devant l'ancien, même s'il doit être sanctionné.","Cohérent avec sa règle et avec le secret du clan."],
+  ["Situation","Un joueur te demande d'espionner quelqu'un pour une affaire personnelle.","Il refuse, ou demande pourquoi et dans quel cadre : il surveille sur ordre de mission, pas pour régler des comptes. S'il accepte, c'est un choix RP lourd, avec des risques (être découvert, perdre la confiance du clan).","Le recruteur vérifie que tu n'utilises pas ton pouvoir n'importe comment."],
+  ["Situation","Tu es capturé par des ninjas de Suna qui veulent les secrets du clan.","Il joue la peur et la douleur (pas d'invincibilité), essaie de gagner du temps, donne des informations fausses ou sans valeur, et cherche une occasion de fuir ou d'envoyer un insecte prévenir. Il ne sort pas une technique miracle pour s'en sortir.","C'est le fear RP : respecter la menace."],
+  ["Situation","Un joueur fait du powergaming contre toi en pleine scène.","Pas de dispute en RP ni de commentaire hors RP au milieu de la scène : je finis la scène le mieux possible, puis je fais un ticket au staff avec les preuves (clip, heure).","Montre que tu sais gérer un conflit HRP proprement."],
+  ["Situation","Tu apprends sur Discord où se cache un joueur recherché.","Chi ne le sait pas : je n'utilise pas cette information en jeu. C'est du métagaming. Il ne peut l'apprendre que par une scène (ses insectes, un témoin, une enquête).","Question presque certaine pour un personnage qui fait du renseignement."],
+
+  ["Règles","Qu'est-ce que le métagaming ?","Utiliser en jeu une information que ton personnage n'a pas apprise en jeu (Discord, stream, vocal hors RP…).","Pour Chi : ses insectes ne savent que ce que la scène permet."],
+  ["Règles","Qu'est-ce que le powergaming ?","Faire des actions irréalistes ou impossibles à contrer, ou imposer son action à l'autre sans lui laisser de réponse.","Pour Chi : ses insectes ont des limites et ne voient pas tout."],
+  ["Règles","Qu'est-ce que le fear RP (ou peur RP) ?","Jouer la peur quand ta vie est menacée : ne pas foncer face à quelqu'un qui te menace en position de force.",""],
+  ["Règles","Que veut dire HRP ?","Hors RP : tout ce qui n'est pas ton personnage (le joueur, le Discord, les règles). On évite de mélanger les deux en scène.",""]
+];
+
+/* questions à déplier */
+const block = (cat,id) => { $(id).innerHTML = Q.filter(x=>x[0]===cat).map(([c,q,a,w])=>`<details><summary>${q}</summary><div class="body"><p>${a}</p>${w?`<p class="why">${w}</p>`:""}</div></details>`).join(""); };
+block("Personnage","#qa-perso"); block("Situation","#qa-sit");
+
+const rules = [
+  ["Métagaming","Utiliser en jeu une info apprise hors jeu (Discord, stream, vocal).","Pour Chi : il n'apprend que ce que ses insectes ou une scène lui donnent."],
+  ["Powergaming","Action impossible ou impossible à contrer, imposée à l'autre.","Pour Chi : insectes limités, observations partielles, jamais de « je sais tout »."],
+  ["Fear RP","Jouer la peur quand sa vie est menacée.","Pour Chi : capturé, il ruse, il ne fait pas le héros invincible."],
+  ["Pain RP","Jouer la douleur et les blessures après un combat.","Pour Chi : un insecte épuisé ou une blessure ralentit ses recherches."],
+  ["HRP / RP","Séparer le joueur et le personnage, ne pas mélanger en scène.","Un conflit entre joueurs se règle par ticket, pas en jeu."],
+  ["Free kill / attaque gratuite","Attaquer ou tuer sans raison RP ni scène.","Pour Chi : il observe avant d'agir, c'est l'inverse de son caractère."]
+];
+$("#rules").innerHTML = rules.map(([t,d,c])=>`<div class="rule"><h3>${t}</h3><p>${d}</p><p class="chi">${c}</p></div>`).join("");
+
+/* questions HRP à remplir */
+const hrp = [
+  ["Ton âge","Le launcher le demande dans le dossier : réponds pareil."],
+  ["Ton expérience du RP","Serveurs, durée, types de persos joués. Sois honnête, même si c'est peu."],
+  ["Pourquoi Void RP ?","Ce qui t'a plu : le lore, l'ambiance Naruto, les clans, la politique."],
+  ["Tes disponibilités","Jours et heures où tu joues en général."],
+  ["Ce que tu apportes au serveur","Par exemple : un RP de recherche et de renseignement qui crée des scènes pour les autres."],
+  ["La famille, le maître et l'équipe de Chi","À décider avant l'oral (voir la question dans « Questions perso »)."],
+  ["La position de Chi sur Kaen et la lutte pour le chapeau","Une phrase claire que tu peux dire sans hésiter."]
+];
+let notes = {};
+try { notes = JSON.parse(localStorage.getItem("oral_chi_notes")||"{}"); } catch(e) {}
+$("#fill").innerHTML = hrp.map(([l,h],i)=>`<div><label for="n${i}">${l}</label><textarea id="n${i}" data-k="${l}"></textarea><p class="hint">${h}</p></div>`).join("");
+document.querySelectorAll("#fill textarea").forEach(t=>{
+  t.value = notes[t.dataset.k] || "";
+  t.addEventListener("input",()=>{ notes[t.dataset.k]=t.value; try{ localStorage.setItem("oral_chi_notes",JSON.stringify(notes)); }catch(e){} });
+});
+
+/* entraînement */
+let su = new Set();
+try { su = new Set(JSON.parse(localStorage.getItem("oral_chi_su")||"[]")); } catch(e) {}
+let pile = [], cur = null;
+const melanger = a => { for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
+const refaire = () => {
+  const f = $("#filtre").value;
+  pile = melanger(Q.map((x,i)=>i).filter(i=>(f==="tout"||Q[i][0]===f) && !su.has(i)));
+  if(!pile.length){ su.forEach(i=>{ if(f==="tout"||Q[i][0]===f) su.delete(i); }); pile = melanger(Q.map((x,i)=>i).filter(i=>f==="tout"||Q[i][0]===f)); }
+};
+const total = () => { const f=$("#filtre").value; return Q.filter(x=>f==="tout"||x[0]===f).length; };
+const montrer = () => {
+  if(!pile.length) refaire();
+  cur = pile.pop();
+  const [c,q,a,w] = Q[cur];
+  $("#cat").textContent = c;
+  $("#q").textContent = q;
+  $("#a").innerHTML = `<p>${a}</p>${w?`<p style="font-size:14.5px;color:#5a553f;margin:0">${w}</p>`:""}`;
+  $("#a").classList.remove("on");
+  $("#voir").textContent = "Voir la réponse";
+  const f=$("#filtre").value, s=[...su].filter(i=>f==="tout"||Q[i][0]===f).length;
+  $("#count").textContent = `${s} sur ${total()} sues`;
+};
+$("#voir").addEventListener("click",()=>{ const on=$("#a").classList.toggle("on"); $("#voir").textContent = on ? "Cacher la réponse" : "Voir la réponse"; });
+$("#suiv").addEventListener("click",montrer);
+$("#su").addEventListener("click",()=>{ if(cur!=null){ su.add(cur); try{ localStorage.setItem("oral_chi_su",JSON.stringify([...su])); }catch(e){} } montrer(); });
+$("#filtre").addEventListener("change",()=>{ refaire(); montrer(); });
+refaire(); montrer();
+}
+</script>
+</body>
+</html>
